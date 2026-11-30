@@ -48,27 +48,29 @@ N 520 100 560 100 {lab=VGND}
 N 560 100 560 200 {lab=VGND}
 N 520 130 540 130 {lab=VGND}
 N 540 130 540 200 {lab=VGND}
-N 340 140 340 170 {lab=TAIL}
-N 340 60 340 80 {lab=TAIL}
-N 280 60 340 60 {lab=TAIL}
-N 280 60 280 170 {lab=TAIL}
-N 300 110 340 110 {lab=VGND}
-N 380 110 380 170 {lab=TAIL}
-N 280 170 380 170 {lab=TAIL}
-N 230 110 300 110 {lab=VGND}
+N 290 170 330 170 {lab=TAIL}
+N 330 170 350 170 {lab=TAIL}
+N 350 170 370 170 {lab=TAIL}
+N 330 130 330 170 {lab=TAIL}
+N 290 100 290 170 {lab=TAIL}
+N 330 70 370 70 {lab=TAIL}
+N 370 70 370 170 {lab=TAIL}
+N 330 100 350 100 {lab=#net1}
+N 270 170 290 170 {lab=TAIL}
+N 350 100 380 100 {lab=#net1}
 C {devices/iopin.sym} -220 -90 0 1 {name=p1 lab=D1}
 C {devices/iopin.sym} 380 -90 0 0 {name=p2 lab=D2}
 C {devices/iopin.sym} -220 0 0 1 {name=p3 lab=VINP}
 C {devices/iopin.sym} 380 0 0 0 {name=p4 lab=VINM}
 C {devices/iopin.sym} -220 70 0 1 {name=p5 lab=VBIAS}
 C {devices/iopin.sym} -220 200 0 1 {name=p6 lab=VGND}
-C {sky130_fd_pr/nfet_01v8.sym} 0 0 0 0 {name=MN1 model=nfet_01v8 W=2 L=1 nf=1 mult=4 sa=0 sb=0 sd=0}
-C {sky130_fd_pr/nfet_01v8.sym} 200 0 0 1 {name=MN2 model=nfet_01v8 W=2 L=1 nf=1 mult=4 sa=0 sb=0 sd=0}
-C {sky130_fd_pr/nfet_01v8.sym} 80 130 0 0 {name=MN4 model=nfet_01v8 W=2 L=1 nf=1 mult=4 sa=0 sb=0 sd=0}
-C {sky130_fd_pr/nfet_01v8.sym} -80 130 0 1 {name=MN3 model=nfet_01v8 W=2 L=1 nf=1 mult=4 sa=0 sb=0 sd=0}
-C {sky130_fd_pr/nfet_01v8.sym} 500 130 0 0 {name=MN6 model=nfet_01v8 W=2 L=1 nf=1 mult=4 sa=0 sb=0 sd=0}
+C {sky130_fd_pr/nfet_01v8.sym} 0 0 0 0 {name=MA[3:0] model=nfet_01v8 W=2 L=1 nf=1 mult=1 sa=0 sb=0 sd=0}
+C {sky130_fd_pr/nfet_01v8.sym} 200 0 0 1 {name=MB[3:0] model=nfet_01v8 W=2 L=1 nf=1 mult=1 sa=0 sb=0 sd=0}
+C {sky130_fd_pr/nfet_01v8.sym} 80 130 0 0 {name=MT[3:0] model=nfet_01v8 W=2 L=1 nf=1 mult=1 sa=0 sb=0 sd=0}
+C {sky130_fd_pr/nfet_01v8.sym} -80 130 0 1 {name=MR[3:0] model=nfet_01v8 W=2 L=1 nf=1 mult=1 sa=0 sb=0 sd=0}
+C {sky130_fd_pr/nfet_01v8.sym} 500 130 0 0 {name=MDUM[3:0] model=nfet_01v8 W=2 L=1 nf=1 mult=1 sa=0 sb=0 sd=0}
 C {devices/lab_pin.sym} 100 60 0 1 {name=l7 sig_type=std_logic lab=TAIL}
 C {devices/lab_pin.sym} 100 -50 0 1 {name=l8 sig_type=std_logic lab=VGND}
-C {sky130_fd_pr/nfet_01v8.sym} 360 110 0 1 {name=MN5 model=nfet_01v8 W=2 L=1 nf=1 mult=16 sa=0 sb=0 sd=0}
-C {devices/lab_pin.sym} 280 160 0 1 {name=l1 sig_type=std_logic lab=TAIL}
-C {devices/lab_pin.sym} 230 110 2 1 {name=l2 sig_type=std_logic lab=VGND}
+C {sky130_fd_pr/nfet_01v8.sym} 310 100 0 0 {name=MDUMT[15:0] model=nfet_01v8 W=2 L=1 nf=1 mult=1 sa=0 sb=0 sd=0}
+C {devices/lab_pin.sym} 270 170 0 0 {name=l1 sig_type=std_logic lab=TAIL}
+C {devices/lab_pin.sym} 380 100 0 1 {name=l2 sig_type=std_logic lab=VGND}
