@@ -1,0 +1,33 @@
+* idle ff_27
+.lib /foss/pdks/sky130A/libs.tech/ngspice/sky130.lib.spice ff
+.include /foss/designs/ELAD-1/cells/ELAD1_ANALOG_CORE/_manual/pex/ELAD1_ANALOG_CORE_pex_sub.spice
+XDUT UA0 UA1 UA2 UA3 UA4 UA5 EN_MG EN_MC EN_PG EN_PC EN_N CLR_MG CLR_MC CLR_PG CLR_PC CLR_N HEN AGG_CLK VDPWR VGND ELAD1_ANALOG_CORE
+VDD VDPWR 0 1.8
+VG0 VGND 0 0
+.option rshunt=1e12
+.temp 27
+VEN_MG EN_MG 0 0
+VCLR_MG CLR_MG 0 1.8
+VEN_MC EN_MC 0 0
+VCLR_MC CLR_MC 0 1.8
+VEN_PG EN_PG 0 0
+VCLR_PG CLR_PG 0 1.8
+VEN_PC EN_PC 0 0
+VCLR_PC CLR_PC 0 1.8
+VEN_N EN_N 0 0
+VCLR_N CLR_N 0 1.8
+VHEN HEN 0 0.0
+VAGG AGG_CLK 0 0
+VUA0 UA0 0 DC 0.9
+VUA1 UA1 0 DC 0.9
+VUA2 UA2 0 DC 0.9
+VUA3 UA3 0 DC 0.9
+VUA4 UA4 0 DC 0.9
+VUA5 UA5 0 DC 0.9
+.control
+set filetype=ascii
+dc VDD 1.8 1.9000000000000001 0.1
+wrdata /foss/designs/ELAD-1/cells/ELAD1_ANALOG_CORE/_manual/results_dc/postC/sweeps/idle_ff_27.txt i(VDD) i(VUA0) i(VUA1) i(VUA2) i(VUA3) i(VUA4) i(VUA5)
+quit
+.endc
+.end

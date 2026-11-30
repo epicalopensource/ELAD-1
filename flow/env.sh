@@ -1,12 +1,17 @@
 #!/bin/bash
-export CELL=ELAD1_HEATER
-export CELLDIR=/foss/designs/ELAD-1/cells/ELAD1_HEATER
+export CELL=ELAD1_ANALOG_CORE
+export CELLDIR=/foss/designs/ELAD-1/cells/ELAD1_ANALOG_CORE
 export PDK_ROOT=${PDK_ROOT:-/foss/pdks}
 export LIB=$PDK_ROOT/sky130A/libs.tech/ngspice/sky130.lib.spice
 export MAGICRC=$PDK_ROOT/sky130A/libs.tech/magic/sky130A.magicrc
 export GDS=$CELLDIR/layout/$CELL.gds
 export SCH=$CELLDIR/schematic/Netlist/$CELL.spice
-export HIN_V=1.8      # heater supply applied on HIN (change if you use another value)
-export PINS=$(grep -i -m1 '^\.subckt' "$SCH" 2>/dev/null | awk '{for(i=3;i<=NF;i++) if($i !~ /=/) printf "%s ",$i}')
+# virtual ties for nets Magic names separately, as "net=target" pairs. Leave empty until pex_c.sh reports a bulk net that is not a pin,
+# e.g. TIES="VSUBS=VGND w_338_2400#=VDPWR". Net names containing coordinates change when the layout changes.
+export TIES=""
+# test settings (override on the command line, e.g. IREF_UA=5 ./run_sim.sh pre $SCH)
+export VDD=${VDD:-1.8} IREF_UA=${IREF_UA:-20} IB_UA=${IB_UA:-20} VQ=${VQ:-0.7} VCM=${VCM:-1.0} VDRAIN=${VDRAIN:-1.2} CPIN=${CPIN:-2p}
+export PINS=$(awk -v c="$CELL" 'tolower($1)==".subckt" && toupper($2)==toupper(c){f=1; for(i=3;i<=NF;i++) p=p" "$i; next}
+  f && /^\+/ {for(i=2;i<=NF;i++) p=p" "$i; next} f{exit} END{print p}' "$SCH" 2>/dev/null | tr ' ' '\n' | grep -v '=' | tr '\n' ' ')
 echo "CELL=$CELL"; echo "PINS=[$PINS]"
 ls -l "$GDS" "$SCH" "$LIB" "$MAGICRC"

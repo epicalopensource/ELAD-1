@@ -1,0 +1,59 @@
+nohup: ignoring input
+method A: Total Nets 1368, Nets extracted 1230
+method B: Total Nets 2086, Nets extracted 33
+using method A
+virtual tie: ELAD1_ANALOG_CORE_0.UA0 -> ua[0]
+virtual tie: ELAD1_ANALOG_CORE_0.UA1 -> ua[1]
+virtual tie: ELAD1_ANALOG_CORE_0.UA2 -> ua[2]
+virtual tie: ELAD1_ANALOG_CORE_0.UA3 -> ua[3]
+virtual tie: ELAD1_ANALOG_CORE_0.UA4 -> ua[4]
+virtual tie: ELAD1_ANALOG_CORE_0.UA5 -> ua[5]
+virtual tie: ELAD1_CONTROL_0.ui_in[0] -> ui_in[0]
+virtual tie: ELAD1_CONTROL_0.ui_in[1] -> ui_in[1]
+virtual tie: ELAD1_CONTROL_0.ui_in[2] -> ui_in[2]
+virtual tie: ELAD1_CONTROL_0.ui_in[3] -> ui_in[3]
+virtual tie: ELAD1_CONTROL_0.ui_in[4] -> ui_in[4]
+virtual tie: ELAD1_CONTROL_0.ui_in[5] -> ui_in[5]
+virtual tie: ELAD1_CONTROL_0.ui_in[6] -> ui_in[6]
+virtual tie: ELAD1_CONTROL_0.ui_in[7] -> ui_in[7]
+virtual tie: ELAD1_CONTROL_0.status[0] -> uo_out[0]
+virtual tie: ELAD1_CONTROL_0.status[1] -> uo_out[1]
+virtual tie: ELAD1_CONTROL_0.status[2] -> uo_out[2]
+virtual tie: ELAD1_CONTROL_0.status[3] -> uo_out[3]
+virtual tie: ELAD1_CONTROL_0.status[4] -> uo_out[4]
+virtual tie: ELAD1_CONTROL_0.status[5] -> uo_out[5]
+virtual tie: ELAD1_CONTROL_0.status[6] -> uo_out[6]
+virtual tie: ELAD1_CONTROL_0.status[7] -> uo_out[7]
+virtual tie: ELAD1_CONTROL_0.clk -> clk
+virtual tie: ELAD1_CONTROL_0.rst_n -> rst_n
+virtual tie: ELAD1_CONTROL_0.ena -> ena
+virtual tie: ELAD1_CONTROL_0.VDPWR -> VDPWR
+virtual tie: ELAD1_CONTROL_0.FILLER_0_158.VNB -> VGND
+devices: 3949  wire resistors: 71427
+largest wire R (ohm):
+R39469 ELAD1_CONTROL_0.FILLER_0_158.VNB.n16049 ELAD1_CONTROL_0.FILLER_0_158.VNB.n404 62915.9
+R39468 ELAD1_CONTROL_0.FILLER_0_158.VNB.n7850 ELAD1_CONTROL_0.FILLER_0_158.VNB.n404 69248.6
+ports missing from the extracted netlist:
+  MISSING: ua[6]
+  MISSING: ua[7]
+bulk nets that are NOT pins (VDPWR.tN / VGND.tN are fine, they are wire-network taps):
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t0
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t100
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1001
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1003
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1005
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1007
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1009
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1011
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1013
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1015
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1017
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1019
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1021
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1023
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1025
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1027
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1029
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t103
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1031
+ELAD1_CONTROL_0.FILLER_0_158.VNB.t1033

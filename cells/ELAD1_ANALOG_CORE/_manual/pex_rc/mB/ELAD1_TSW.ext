@@ -1,0 +1,159 @@
+timestamp 1624360845
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use ELAD1_TGA ELAD1_TGA_0 1 0 111 0 1 0
+use vias_gen$145 vias_gen$145_2 1 0 771 0 1 1164
+use nfet$9 nfet$9_0 1 0 1215 0 1 269
+use vias_gen$6$6 vias_gen$6$6_1 1 0 982 0 1 505
+use ELAD1_TGA ELAD1_TGA_1 1 0 1401 0 1 0
+use vias_gen$145 vias_gen$145_1 1 0 1499 0 1 1164
+use vias_gen$145 vias_gen$145_0 0 1 1313 -1 0 432
+use vias_gen$2$24 vias_gen$2$24_0 1 0 1634 0 1 936
+use vias_gen$6$6 vias_gen$6$6_0 1 0 1540 0 1 505
+use vias_gen$8$7 vias_gen$8$7_1 1 0 1257 0 1 525
+use vias_gen$8$7 vias_gen$8$7_0 1 0 1256 0 1 1386
+node "ENB" 0 0 125 1412 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "A" 0 0 125 1105 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "EN" 0 0 125 542 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "m3_983_505#" 0 176.456 983 505 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 41646 1394 0 0 0 0 0 0
+node "B" 1 450.02 125 936 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 109494 3450 0 0 0 0 0 0
+node "m2_1313_300#" 2 221.611 1313 300 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 35152 1456 0 0 0 0 0 0 0 0
+node "m2_1256_519r#" 2 377.506 1256 519 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 58624 1960 0 0 0 0 0 0 0 0
+node "m1_772_1164#" 2 186.196 772 1164 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 45032 1836 0 0 0 0 0 0 0 0 0 0
+node "m1_1165_1389#" 1 4.66162 1165 1389 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11500 592 0 0 0 0 0 0 0 0 0 0
+node "VDPWR" 2 835.158 0 2160 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 516000 5560 0 0 0 0 0 0 0 0 0 0
+node "VGND" 128 1495.48 1201 141 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3468 408 521106 5782 0 0 0 0 0 0 0 0 0 0
+node "w_0_1228#" 2343 8096.04 0 1228 nw 0 0 0 0 2698680 7252 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "m2_1313_300#" "m2_1256_519r#" 1.40845
+cap "m3_983_505#" "m2_1256_519r#" 26.6227
+cap "m2_1313_300#" "w_0_1228#" 7.73541
+cap "m2_1256_519r#" "B" 46.4137
+cap "m1_1165_1389#" "m1_772_1164#" 24.6637
+cap "w_0_1228#" "B" 146.128
+cap "m2_1313_300#" "m3_983_505#" 63.5321
+cap "m2_1313_300#" "B" 8.76539
+cap "m3_983_505#" "B" 52.4652
+cap "m1_772_1164#" "m2_1256_519r#" 37.4198
+cap "m1_772_1164#" "w_0_1228#" 104.024
+cap "m2_1313_300#" "m1_772_1164#" 1.77101
+cap "m1_772_1164#" "m3_983_505#" 1.80042
+cap "m1_772_1164#" "B" 28.336
+cap "m1_1165_1389#" "VGND" 0.0295186
+cap "m1_1165_1389#" "VDPWR" 7.09677
+cap "m2_1256_519r#" "VGND" 4.08518
+cap "m2_1256_519r#" "VDPWR" 0.297034
+cap "w_0_1228#" "VGND" 28.326
+cap "w_0_1228#" "VDPWR" 578.371
+cap "m2_1313_300#" "VGND" 17.9743
+cap "m2_1313_300#" "VDPWR" 0.0820633
+cap "m3_983_505#" "VGND" 32.9752
+cap "B" "VGND" 17.456
+cap "B" "VDPWR" 10.9709
+cap "m1_1165_1389#" "m2_1256_519r#" 21.6031
+cap "m1_1165_1389#" "w_0_1228#" 69.8066
+cap "m2_1313_300#" "m1_1165_1389#" 0.0721369
+cap "m1_772_1164#" "VGND" 18.9611
+cap "m1_1165_1389#" "B" 1.70823
+cap "m1_772_1164#" "VDPWR" 13.6338
+cap "w_0_1228#" "m2_1256_519r#" 11.4182
+cap "vias_gen$145_0/m1_0_0#" "ELAD1_TGA_1/VDPWR" -17.3308
+cap "vias_gen$6$6_0/m1_0_0#" "ELAD1_TGA_1/VDPWR" 0.00607286
+cap "vias_gen$145_0/m1_0_0#" "vias_gen$8$7_0/m1_0_0#" 53.7965
+cap "vias_gen$145_0/m1_0_0#" "ELAD1_TGA_0/A" 166.573
+cap "vias_gen$145_0/m1_0_0#" "ELAD1_TGA_1/VGND" 45.4204
+cap "vias_gen$2$24_0/m2_0_0#" "vias_gen$145_0/m1_0_0#" 200.605
+cap "vias_gen$6$6_0/m1_0_0#" "vias_gen$8$7_0/m1_0_0#" 36.1188
+cap "vias_gen$8$7_0/m1_0_0#" "ELAD1_TGA_1/VDPWR" 3.90263
+cap "vias_gen$6$6_0/m1_0_0#" "ELAD1_TGA_0/A" 12.7544
+cap "ELAD1_TGA_0/A" "ELAD1_TGA_1/VDPWR" -16.2115
+cap "vias_gen$6$6_0/m1_0_0#" "ELAD1_TGA_1/VGND" 54.7922
+cap "ELAD1_TGA_1/VDPWR" "ELAD1_TGA_1/VGND" -0.864953
+cap "vias_gen$2$24_0/m2_0_0#" "vias_gen$6$6_0/m1_0_0#" 13.8244
+cap "vias_gen$2$24_0/m2_0_0#" "ELAD1_TGA_1/VDPWR" -46.407
+cap "vias_gen$8$7_0/m1_0_0#" "ELAD1_TGA_0/A" -24.3571
+cap "vias_gen$8$7_0/m1_0_0#" "ELAD1_TGA_1/VGND" 18.8827
+cap "ELAD1_TGA_0/A" "ELAD1_TGA_1/VGND" 4.01879
+cap "vias_gen$2$24_0/m2_0_0#" "vias_gen$8$7_0/m1_0_0#" 41.3754
+cap "vias_gen$2$24_0/m2_0_0#" "ELAD1_TGA_0/A" 197.079
+cap "vias_gen$2$24_0/m2_0_0#" "ELAD1_TGA_1/VGND" 8.62888
+cap "vias_gen$145_0/m1_0_0#" "vias_gen$6$6_0/m1_0_0#" 14.4822
+cap "vias_gen$145_0/m1_0_0#" "ELAD1_TGA_1/VGND" 18.4227
+cap "vias_gen$8$7_0/m1_0_0#" "vias_gen$2$24_0/m2_0_0#" 13.3188
+cap "vias_gen$145_0/m1_0_0#" "vias_gen$6$6_0/m1_0_0#" 63.2804
+cap "vias_gen$8$7_0/m1_0_0#" "ELAD1_TGA_1/VDPWR" 2.07105
+cap "vias_gen$6$6_0/m1_0_0#" "ELAD1_TGA_1/VGND" 44.3457
+cap "vias_gen$145_0/m1_0_0#" "vias_gen$8$7_0/m1_0_0#" 14.4451
+cap "vias_gen$145_0/m1_0_0#" "ELAD1_TGA_0/A" 4.43054
+cap "vias_gen$8$7_0/m1_0_0#" "ELAD1_TGA_1/VGND" 0.951098
+cap "vias_gen$8$7_0/m1_0_0#" "vias_gen$6$6_0/m1_0_0#" 5.56392
+cap "ELAD1_TGA_1/VDPWR" "vias_gen$2$24_0/m2_0_0#" -16.9958
+cap "vias_gen$145_0/m1_0_0#" "vias_gen$2$24_0/m2_0_0#" 122.737
+cap "ELAD1_TGA_1/VGND" "vias_gen$2$24_0/m2_0_0#" 6.60152
+cap "vias_gen$8$7_0/m1_0_0#" "ELAD1_TGA_0/A" 0.0106186
+cap "vias_gen$145_0/m1_0_0#" "ELAD1_TGA_1/VDPWR" -20.4581
+cap "vias_gen$6$6_0/m1_0_0#" "vias_gen$2$24_0/m2_0_0#" 17.2486
+cap "ELAD1_TGA_1/VDPWR" "ELAD1_TGA_1/VGND" -10.5368
+cap "vias_gen$6$6_0/m1_0_0#" "ELAD1_TGA_1/VDPWR" 0.000768992
+cap "ELAD1_TGA_0/A" "vias_gen$8$7_0/m1_0_0#" 3.87256
+cap "vias_gen$145_0/m1_0_0#" "ELAD1_TGA_1/VDPWR" -4.34909
+cap "vias_gen$145_0/m1_0_0#" "ELAD1_TGA_0/A" 22.6243
+cap "ELAD1_TGA_1/VDPWR" "ELAD1_TGA_0/A" 115.531
+cap "vias_gen$2$24_0/m2_0_0#" "vias_gen$8$7_0/m1_0_0#" 0.010465
+cap "vias_gen$145_0/m1_0_0#" "vias_gen$2$24_0/m2_0_0#" 0.00693295
+cap "vias_gen$2$24_0/m2_0_0#" "ELAD1_TGA_1/VDPWR" -0.69933
+cap "vias_gen$2$24_0/m2_0_0#" "ELAD1_TGA_0/A" 0.0204751
+cap "vias_gen$145_0/m1_0_0#" "vias_gen$8$7_0/m1_0_0#" 0.200977
+cap "ELAD1_TGA_1/VDPWR" "vias_gen$8$7_0/m1_0_0#" 8.60861
+cap "vias_gen$6$6_0/m1_0_0#" "vias_gen$145_0/m1_0_0#" -0.00253452
+cap "vias_gen$145_0/m1_0_0#" "ELAD1_TGA_0/A" 22.5812
+cap "ELAD1_TGA_1/VDPWR" "vias_gen$8$7_0/m1_0_0#" 6.74114
+cap "vias_gen$2$24_0/m2_0_0#" "ELAD1_TGA_1/VDPWR" -0.157809
+cap "vias_gen$145_0/m1_0_0#" "ELAD1_TGA_1/VGND" -0.0104496
+cap "vias_gen$145_0/m1_0_0#" "ELAD1_TGA_1/VDPWR" 112.843
+cap "vias_gen$8$7_0/m1_0_0#" "ELAD1_TGA_0/A" 0.0551417
+cap "vias_gen$145_0/m1_0_0#" "vias_gen$8$7_0/m1_0_0#" 1.09401
+cap "vias_gen$2$24_0/m2_0_0#" "vias_gen$145_0/m1_0_0#" 0.0615755
+merge "vias_gen$6$6_0/m1_0_0#" "ELAD1_TGA_1/EN" -383.397 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6808 -480 0 0 -9702 -558 0 0 0 0 0 0
+merge "ELAD1_TGA_1/EN" "vias_gen$6$6_1/m1_0_0#"
+merge "vias_gen$6$6_1/m1_0_0#" "m3_983_505#"
+merge "m3_983_505#" "ELAD1_TGA_0/EN"
+merge "ELAD1_TGA_0/EN" "EN"
+merge "vias_gen$8$7_0/VSUBS" "vias_gen$8$7_1/VSUBS" -1789.48 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3468 -408 -427522 -5178 0 0 0 0 0 0 0 0 0 0
+merge "vias_gen$8$7_1/VSUBS" "vias_gen$6$6_0/VSUBS"
+merge "vias_gen$6$6_0/VSUBS" "vias_gen$2$24_0/VSUBS"
+merge "vias_gen$2$24_0/VSUBS" "vias_gen$145_0/VSUBS"
+merge "vias_gen$145_0/VSUBS" "vias_gen$145_1/VSUBS"
+merge "vias_gen$145_1/VSUBS" "ELAD1_TGA_1/VSUBS"
+merge "ELAD1_TGA_1/VSUBS" "ELAD1_TGA_1/VGND"
+merge "ELAD1_TGA_1/VGND" "vias_gen$6$6_1/VSUBS"
+merge "vias_gen$6$6_1/VSUBS" "nfet$9_0/a_0_0#"
+merge "nfet$9_0/a_0_0#" "vias_gen$145_2/VSUBS"
+merge "vias_gen$145_2/VSUBS" "ELAD1_TGA_0/VSUBS"
+merge "ELAD1_TGA_0/VSUBS" "VSUBS"
+merge "VSUBS" "nfet$9_0/a_n123_n128#"
+merge "nfet$9_0/a_n123_n128#" "ELAD1_TGA_0/VGND"
+merge "ELAD1_TGA_0/VGND" "VGND"
+merge "ELAD1_TGA_1/VDPWR" "ELAD1_TGA_0/VDPWR" -7907.99 0 0 0 0 -2234256 -8456 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -427200 -5072 0 0 0 0 0 0 0 0 0 0
+merge "ELAD1_TGA_0/VDPWR" "VDPWR"
+merge "VDPWR" "w_0_1228#"
+merge "vias_gen$145_0/m1_0_0#" "nfet$9_0/a_90_0#" -1156.2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -19644 -1088 -13988 -954 0 0 0 0 0 0 0 0
+merge "nfet$9_0/a_90_0#" "vias_gen$145_1/m1_0_0#"
+merge "vias_gen$145_1/m1_0_0#" "ELAD1_TGA_1/A"
+merge "ELAD1_TGA_1/A" "m2_1313_300#"
+merge "m2_1313_300#" "vias_gen$145_2/m1_0_0#"
+merge "vias_gen$145_2/m1_0_0#" "ELAD1_TGA_0/B"
+merge "ELAD1_TGA_0/B" "m1_772_1164#"
+merge "vias_gen$2$24_0/m2_0_0#" "B" -383.271 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7054 -388 -9900 -432 0 0 0 0 0 0
+merge "B" "ELAD1_TGA_1/B"
+merge "vias_gen$8$7_0/m1_0_0#" "vias_gen$8$7_1/m1_0_0#" -370.888 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5504 -612 -6410 -779 0 0 0 0 0 0 0 0
+merge "vias_gen$8$7_1/m1_0_0#" "m2_1256_519r#"
+merge "m2_1256_519r#" "nfet$9_0/a_48_240#"
+merge "nfet$9_0/a_48_240#" "ELAD1_TGA_1/ENB"
+merge "ELAD1_TGA_1/ENB" "ELAD1_TGA_0/ENB"
+merge "ELAD1_TGA_0/ENB" "ENB"
+merge "ENB" "m1_1165_1389#"
+merge "ELAD1_TGA_0/A" "A" -359.166 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

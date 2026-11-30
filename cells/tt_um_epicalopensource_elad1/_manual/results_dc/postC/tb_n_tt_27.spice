@@ -1,0 +1,39 @@
+* noise tt_27
+.lib /foss/pdks/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.include /foss/designs/ELAD-1/cells/tt_um_epicalopensource_elad1/_manual/pex/tt_um_epicalopensource_elad1_pex_sub.spice
+XDUT ui_in_7 ui_in_6 ui_in_5 ui_in_4 ui_in_3 ui_in_2 ui_in_1 ui_in_0 ua_7 ua_6 ua_5 ua_4 ua_3 ua_2 ua_1 ua_0 ena clk rst_n uo_out_7 uo_out_6 uo_out_5 uo_out_4 uo_out_3 uo_out_2 uo_out_1 uo_out_0 VGND VDPWR tt_um_epicalopensource_elad1
+VDD VDPWR 0 1.8
+VG0 VGND 0 0
+.option rshunt=1e12
+.temp 27
+VUI0 ui_in_0 0 DC 1.8
+VUI1 ui_in_1 0 DC 1.8
+VUI2 ui_in_2 0 DC 0
+VUI3 ui_in_3 0 DC 0
+VUI4 ui_in_4 0 DC 1.8
+VUI5 ui_in_5 0 DC 0
+VUI6 ui_in_6 0 DC 0
+VUI7 ui_in_7 0 DC 1.8
+VENA ena 0 DC 1.8
+VCLK clk 0 PULSE(0 1.8 0 100p 100p 49.9n 100n)
+VRST rst_n 0 PWL(0 0 300n 0 300.1n 1.8)
+CUO0 uo_out_0 0 10f
+CUO1 uo_out_1 0 10f
+CUO2 uo_out_2 0 10f
+CUO3 uo_out_3 0 10f
+CUO4 uo_out_4 0 10f
+CUO5 uo_out_5 0 10f
+CUO6 uo_out_6 0 10f
+CUO7 uo_out_7 0 10f
+VQ ua_1 0 DC 0.7
+VSUB ua_0 0 0
+CA ua_3 0 2p
+CB ua_4 0 2p
+.control
+set filetype=ascii
+tran 0.2n 4300n
+wrdata /foss/designs/ELAD-1/cells/tt_um_epicalopensource_elad1/_manual/results_dc/postC/sweeps/n_tt_27.txt v(ua_3) v(ua_4) i(VSUB) i(VDD)
+wrdata /foss/designs/ELAD-1/cells/tt_um_epicalopensource_elad1/_manual/results_dc/postC/sweeps/st_n_tt_27.txt v(uo_out_0) v(uo_out_1) v(uo_out_2) v(uo_out_3) v(uo_out_4) v(uo_out_5) v(uo_out_6) v(uo_out_7)
+quit
+.endc
+.end

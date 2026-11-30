@@ -1,0 +1,424 @@
+** sch_path: /foss/designs/ELAD-1/cells/tt_um_epicalopensource_elad1/schematic/tt_um_epicalopensource_elad1.sch
+.subckt tt_um_epicalopensource_elad1 ui_in[7] ui_in[6] ui_in[5] ui_in[4] ui_in[3] ui_in[2] ui_in[1] ui_in[0] ua[7] ua[6] ua[5]
++ ua[4] ua[3] ua[2] ua[1] ua[0] ena clk rst_n uo_out[7] uo_out[6] uo_out[5] uo_out[4] uo_out[3] uo_out[2] uo_out[1] uo_out[0] VGND VDPWR
+*.PININFO ui_in[7:0]:I ua[7:0]:B ena:I clk:I rst_n:I uo_out[7:0]:O VDPWR:B VGND:B
+xcore ua[0] ua[1] ua[2] ua[3] ua[4] ua[5] ui_in[7] ui_in[6] ui_in[5] ui_in[4] ui_in[3] ui_in[2] ui_in[1] ui_in[0] clk rst_n ena
++ uo_out[7] uo_out[6] uo_out[5] uo_out[4] uo_out[3] uo_out[2] uo_out[1] uo_out[0] VDPWR VGND ELAD1_CORE
+.ends
+
+* expanding   symbol:  ELAD1_CORE.sym # of pins=13
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_CORE/schematic/ELAD1_CORE.sym
+** sch_path: /foss/designs/ELAD-1/cells/ELAD1_CORE/schematic/ELAD1_CORE.sch
+.subckt ELAD1_CORE UA0 UA1 UA2 UA3 UA4 UA5 ui_in[7] ui_in[6] ui_in[5] ui_in[4] ui_in[3] ui_in[2] ui_in[1] ui_in[0] clk rst_n ena
++ uo_out[7] uo_out[6] uo_out[5] uo_out[4] uo_out[3] uo_out[2] uo_out[1] uo_out[0] VDPWR VGND
+*.PININFO UA0:B UA1:B UA2:B UA3:B UA4:B UA5:B ui_in[7:0]:I clk:I rst_n:I ena:I uo_out[7:0]:O VDPWR:B VGND:B
+xctl clk rst_n ena ui_in[7] ui_in[6] ui_in[5] ui_in[4] ui_in[3] ui_in[2] ui_in[1] ui_in[0] EN_MG EN_MC EN_PG EN_PC EN_N CLR_MG
++ CLR_MC CLR_PG CLR_PC CLR_N HEN AGG_CLK uo_out[7] uo_out[6] uo_out[5] uo_out[4] uo_out[3] uo_out[2] uo_out[1] uo_out[0] VDPWR VGND
++ ELAD1_CONTROL
+xana UA0 UA1 UA2 UA3 UA4 UA5 EN_MG EN_MC EN_PG EN_PC EN_N CLR_MG CLR_MC CLR_PG CLR_PC CLR_N HEN AGG_CLK VDPWR VGND
++ ELAD1_ANALOG_CORE
+.ends
+
+
+* expanding   symbol:  ELAD1_CONTROL.sym # of pins=19
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_CONTROL/schematic/ELAD1_CONTROL.sym
+.include "/foss/designs/ELAD-1/cells/ELAD1_CONTROL/synth/ELAD1_CONTROL_lvs_notie.spice"
+
+* expanding   symbol:  ELAD1_ANALOG_CORE.sym # of pins=20
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_ANALOG_CORE/schematic/ELAD1_ANALOG_CORE.sym
+** sch_path: /foss/designs/ELAD-1/cells/ELAD1_ANALOG_CORE/schematic/ELAD1_ANALOG_CORE.sch
+.subckt ELAD1_ANALOG_CORE UA0 UA1 UA2 UA3 UA4 UA5 EN_MG EN_MC EN_PG EN_PC EN_N CLR_MG CLR_MC CLR_PG CLR_PC CLR_N HEN AGG_CLK VDPWR
++ VGND
+*.PININFO UA0:B UA1:B UA2:B UA3:B UA4:B UA5:B EN_MG:B EN_MC:B EN_PG:B EN_PC:B EN_N:B CLR_MG:B CLR_MC:B CLR_PG:B CLR_PC:B CLR_N:B
+*+ HEN:B AGG_CLK:B VDPWR:B VGND:B
+XSEL UA0 UA1 UA2 UA3 UA4 REF_G OUT_G REF_C OUT_C VBIAS_G VINP_G VINM_G D1_G D2_G VBIAS_C VINP_C VINM_C D1_C D2_C VQUIET_A VQUIET_B
++ OUT_A OUT_B SUBI EN_MG EN_MC EN_PG EN_PC EN_N CLR_MG CLR_MC CLR_PG CLR_PC CLR_N VDPWR VGND ELAD1_ANALOG_SELECTOR
+XMIR_G REF_G OUT_G VGND ELAD1_MIRROR_GROUPED
+XMIR_C REF_C OUT_C VGND ELAD1_MIRROR_CC
+XPAIR_G VINP_G VINM_G D1_G D2_G VBIAS_G VGND ELAD1_PAIR_GROUPED
+XPAIR_C VINP_C VINM_C D1_C D2_C VBIAS_C VGND ELAD1_PAIR_CC
+XVIC_A VQUIET_A OUT_A VDPWR VGND VGND ELAD1_VICTIM_BASELINE
+XVIC_B VQUIET_B OUT_B VDPWR VGND VGND ELAD1_VICTIM_GUARDED
+XHTR UA5 HEN VGND ELAD1_HEATER
+XAGG AGG_CLK EN_N VDPWR VGND SUBI ELAD1_AGGRESSOR
+.ends
+
+
+* expanding   symbol:  ELAD1_ANALOG_SELECTOR.sym # of pins=36
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_ANALOG_SELECTOR/schematic/ELAD1_ANALOG_SELECTOR.sym
+** sch_path: /foss/designs/ELAD-1/cells/ELAD1_ANALOG_SELECTOR/schematic/ELAD1_ANALOG_SELECTOR.sch
+.subckt ELAD1_ANALOG_SELECTOR UA0 UA1 UA2 UA3 UA4 REF_G OUT_G REF_C OUT_C VBIAS_G VINP_G VINM_G D1_G D2_G VBIAS_C VINP_C VINM_C
++ D1_C D2_C VQUIET_A VQUIET_B OUT_A OUT_B SUBI EN_MG EN_MC EN_PG EN_PC EN_N CLR_MG CLR_MC CLR_PG CLR_PC CLR_N VDPWR VGND
+*.PININFO UA0:B UA1:B UA2:B UA3:B UA4:B REF_G:B OUT_G:B REF_C:B OUT_C:B VBIAS_G:B VINP_G:B VINM_G:B D1_G:B D2_G:B VBIAS_C:B
+*+ VINP_C:B VINM_C:B D1_C:B D2_C:B VQUIET_A:B VQUIET_B:B OUT_A:B OUT_B:B SUBI:B EN_MG:B EN_MC:B EN_PG:B EN_PC:B EN_N:B CLR_MG:B CLR_MC:B
+*+ CLR_PG:B CLR_PC:B CLR_N:B VDPWR:B VGND:B
+XSMG0 UA0 REF_G EN_MG ENB_MG VDPWR VGND ELAD1_TGA
+XSMG3 UA3 REF_G EN_MG ENB_MG VDPWR VGND ELAD1_TGB
+XSMG2 UA2 OUT_G EN_MG ENB_MG VDPWR VGND ELAD1_TGB
+XSMG4 UA4 OUT_G EN_MG ENB_MG VDPWR VGND ELAD1_TGA
+XCL_REF_G REF_G CLR_MG VGND ELAD1_CLAMP
+XSMC0 UA0 REF_C EN_MC ENB_MC VDPWR VGND ELAD1_TGA
+XSMC3 UA3 REF_C EN_MC ENB_MC VDPWR VGND ELAD1_TGB
+XSMC2 UA2 OUT_C EN_MC ENB_MC VDPWR VGND ELAD1_TGB
+XSMC4 UA4 OUT_C EN_MC ENB_MC VDPWR VGND ELAD1_TGA
+XCL_REF_C REF_C CLR_MC VGND ELAD1_CLAMP
+XSPG0 UA0 VBIAS_G EN_PG ENB_PG VDPWR VGND ELAD1_TGA
+XSPG1 UA1 VINP_G EN_PG ENB_PG VDPWR VGND ELAD1_TGB
+XSPG2 UA2 VINM_G EN_PG ENB_PG VDPWR VGND ELAD1_TGB
+XSPG3 UA3 D1_G EN_PG ENB_PG VDPWR VGND ELAD1_TGA
+XSPG4 UA4 D2_G EN_PG ENB_PG VDPWR VGND ELAD1_TGA
+XCL_VBIAS_G VBIAS_G CLR_PG VGND ELAD1_CLAMP
+XCL_VINP_G VINP_G CLR_PG VGND ELAD1_CLAMP
+XCL_VINM_G VINM_G CLR_PG VGND ELAD1_CLAMP
+XSPC0 UA0 VBIAS_C EN_PC ENB_PC VDPWR VGND ELAD1_TGA
+XSPC1 UA1 VINP_C EN_PC ENB_PC VDPWR VGND ELAD1_TGB
+XSPC2 UA2 VINM_C EN_PC ENB_PC VDPWR VGND ELAD1_TGB
+XSPC3 UA3 D1_C EN_PC ENB_PC VDPWR VGND ELAD1_TGA
+XSPC4 UA4 D2_C EN_PC ENB_PC VDPWR VGND ELAD1_TGA
+XCL_VBIAS_C VBIAS_C CLR_PC VGND ELAD1_CLAMP
+XCL_VINP_C VINP_C CLR_PC VGND ELAD1_CLAMP
+XCL_VINM_C VINM_C CLR_PC VGND ELAD1_CLAMP
+XSN0 UA0 SUBI EN_N ENB_N VDPWR VGND ELAD1_TGB
+XSN2 UA2 SUBI EN_N ENB_N VDPWR VGND ELAD1_TGB
+XSN1A UA1 VQUIET_A EN_N ENB_N VDPWR VGND ELAD1_TGB
+XSN3 UA3 OUT_A EN_N ENB_N VDPWR VGND ELAD1_TSW
+XSN1B UA1 VQUIET_B EN_N ENB_N VDPWR VGND ELAD1_TGB
+XSN4 UA4 OUT_B EN_N ENB_N VDPWR VGND ELAD1_TSW
+XCL_VQ_A VQUIET_A CLR_N VGND ELAD1_CLAMP
+XCL_VQ_B VQUIET_B CLR_N VGND ELAD1_CLAMP
+XINV_MG EN_MG ENB_MG VDPWR VGND ELAD1_INV
+XINV_MC EN_MC ENB_MC VDPWR VGND ELAD1_INV
+XINV_PG EN_PG ENB_PG VDPWR VGND ELAD1_INV
+XINV_PC EN_PC ENB_PC VDPWR VGND ELAD1_INV
+XINV_N EN_N ENB_N VDPWR VGND ELAD1_INV
+.ends
+
+
+* expanding   symbol:  ELAD1_MIRROR_GROUPED.sym # of pins=3
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_MIRROR_GROUPED/schematic/ELAD1_MIRROR_GROUPED.sym
+** sch_path: /foss/designs/ELAD-1/cells/ELAD1_MIRROR_GROUPED/schematic/ELAD1_MIRROR_GROUPED.sch
+.subckt ELAD1_MIRROR_GROUPED REF OUT VGND
+*.PININFO REF:B OUT:B VGND:B
+XM1 REF REF VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0 mult=8
++ m=8
+XM2 OUT REF VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0 mult=8
++ m=8
+XM3 VGND VGND VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=8 m=8
+.ends
+
+
+* expanding   symbol:  ELAD1_MIRROR_CC.sym # of pins=3
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_MIRROR_CC/schematic/ELAD1_MIRROR_CC.sym
+** sch_path: /foss/designs/ELAD-1/cells/ELAD1_MIRROR_CC/schematic/ELAD1_MIRROR_CC.sch
+.subckt ELAD1_MIRROR_CC REF OUT VGND
+*.PININFO REF:B OUT:B VGND:B
+XM1 REF REF VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0 mult=8
++ m=8
+XM2 OUT REF VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0 mult=8
++ m=8
+XM3 VGND VGND VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=8 m=8
+.ends
+
+
+* expanding   symbol:  ELAD1_PAIR_GROUPED.sym # of pins=6
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_PAIR_GROUPED/schematic/ELAD1_PAIR_GROUPED.sym
+** sch_path: /foss/designs/ELAD-1/cells/ELAD1_PAIR_GROUPED/schematic/ELAD1_PAIR_GROUPED.sch
+.subckt ELAD1_PAIR_GROUPED VINP VINM D1 D2 VBIAS VGND
+*.PININFO D1:B D2:B VINP:B VINM:B VBIAS:B VGND:B
+XMA[3] D1 VINP TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMA[2] D1 VINP TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMA[1] D1 VINP TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMA[0] D1 VINP TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMB[3] D2 VINM TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMB[2] D2 VINM TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMB[1] D2 VINM TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMB[0] D2 VINM TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMT[3] TAIL VBIAS VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMT[2] TAIL VBIAS VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMT[1] TAIL VBIAS VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMT[0] TAIL VBIAS VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMR[3] VBIAS VBIAS VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMR[2] VBIAS VBIAS VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMR[1] VBIAS VBIAS VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMR[0] VBIAS VBIAS VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUM[3] VGND VGND VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUM[2] VGND VGND VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUM[1] VGND VGND VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUM[0] VGND VGND VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[15] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[14] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[13] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[12] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[11] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[10] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[9] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[8] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[7] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[6] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[5] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[4] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[3] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[2] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[1] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[0] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  ELAD1_PAIR_CC.sym # of pins=6
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_PAIR_CC/schematic/ELAD1_PAIR_CC.sym
+** sch_path: /foss/designs/ELAD-1/cells/ELAD1_PAIR_CC/schematic/ELAD1_PAIR_CC.sch
+.subckt ELAD1_PAIR_CC VINP VINM D1 D2 VBIAS VGND
+*.PININFO D1:B D2:B VINP:B VINM:B VBIAS:B VGND:B
+XMA[3] D1 VINP TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMA[2] D1 VINP TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMA[1] D1 VINP TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMA[0] D1 VINP TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMB[3] D2 VINM TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMB[2] D2 VINM TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMB[1] D2 VINM TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMB[0] D2 VINM TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMT[3] TAIL VBIAS VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMT[2] TAIL VBIAS VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMT[1] TAIL VBIAS VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMT[0] TAIL VBIAS VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMR[3] VBIAS VBIAS VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMR[2] VBIAS VBIAS VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMR[1] VBIAS VBIAS VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMR[0] VBIAS VBIAS VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUM[3] VGND VGND VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUM[2] VGND VGND VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUM[1] VGND VGND VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUM[0] VGND VGND VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[15] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[14] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[13] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[12] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[11] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[10] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[9] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[8] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[7] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[6] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[5] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[4] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[3] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[2] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[1] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMDUMT[0] TAIL TAIL TAIL VGND sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  ELAD1_VICTIM_BASELINE.sym # of pins=5
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_VICTIM_BASELINE/schematic/ELAD1_VICTIM_BASELINE.sym
+** sch_path: /foss/designs/ELAD-1/cells/ELAD1_VICTIM_BASELINE/schematic/ELAD1_VICTIM_BASELINE.sch
+.subckt ELAD1_VICTIM_BASELINE VQUIET OUT VDPWR VGND SUBQ
+*.PININFO VQUIET:B OUT:B VDPWR:B VGND:B SUBQ:B
+XMVIC[1] OUT VQUIET VGND SUBQ sky130_fd_pr__nfet_01v8 L=1 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0
++ sd=0 mult=1
+XMVIC[0] OUT VQUIET VGND SUBQ sky130_fd_pr__nfet_01v8 L=1 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0
++ sd=0 mult=1
+XMD[1] VGND VGND VGND SUBQ sky130_fd_pr__nfet_01v8 L=1 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=2 m=2
+XMD[0] VGND VGND VGND SUBQ sky130_fd_pr__nfet_01v8 L=1 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=2 m=2
+XR1 OUT VDPWR SUBQ sky130_fd_pr__res_xhigh_po_0p69 L=31.7 mult=1
+.ends
+
+
+* expanding   symbol:  ELAD1_VICTIM_GUARDED.sym # of pins=5
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_VICTIM_GUARDED/schematic/ELAD1_VICTIM_GUARDED.sym
+** sch_path: /foss/designs/ELAD-1/cells/ELAD1_VICTIM_GUARDED/schematic/ELAD1_VICTIM_GUARDED.sch
+.subckt ELAD1_VICTIM_GUARDED VQUIET OUT VDPWR VGND SUBQ
+*.PININFO VQUIET:B OUT:B VDPWR:B VGND:B SUBQ:B
+XMVIC[1] OUT VQUIET VGND SUBQ sky130_fd_pr__nfet_01v8 L=1 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0
++ sd=0 mult=1
+XMVIC[0] OUT VQUIET VGND SUBQ sky130_fd_pr__nfet_01v8 L=1 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0
++ sd=0 mult=1
+XM1[1] VGND VGND VGND SUBQ sky130_fd_pr__nfet_01v8 L=1 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=2 m=2
+XM1[0] VGND VGND VGND SUBQ sky130_fd_pr__nfet_01v8 L=1 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=2 m=2
+XR1 OUT VDPWR SUBQ sky130_fd_pr__res_xhigh_po_0p69 L=31.7 mult=1
+.ends
+
+
+* expanding   symbol:  ELAD1_HEATER.sym # of pins=3
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_HEATER/schematic/ELAD1_HEATER.sym
+** sch_path: /foss/designs/ELAD-1/cells/ELAD1_HEATER/schematic/ELAD1_HEATER.sch
+.subckt ELAD1_HEATER HIN HEN VGND
+*.PININFO HIN:B HEN:B VGND:B
+XMSW HD HEN VGND VGND sky130_fd_pr__nfet_01v8 L=0.15 W=40 nf=1 ad=11.6 as=11.6 pd=80.58 ps=80.58 nrd=0.00725 nrs=0.00725 sa=0 sb=0
++ sd=0 mult=1
+XR1[1] HD HIN VGND sky130_fd_pr__res_high_po_5p73 L=51.8 mult=1
+XR1[0] HD HIN VGND sky130_fd_pr__res_high_po_5p73 L=51.8 mult=1
+.ends
+
+
+* expanding   symbol:  ELAD1_AGGRESSOR.sym # of pins=5
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_AGGRESSOR/schematic/ELAD1_AGGRESSOR.sym
+** sch_path: /foss/designs/ELAD-1/cells/ELAD1_AGGRESSOR/schematic/ELAD1_AGGRESSOR.sch
+.subckt ELAD1_AGGRESSOR AGG_CLK EN VDPWR VGND SUBI
+*.PININFO AGG_CLK:B EN:B VDPWR:B VGND:B SUBI:B
+XMGIP1 gip ENB VDPWR VDPWR sky130_fd_pr__pfet_01v8 L=0.15 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMGIP2 GI CKB gip VDPWR sky130_fd_pr__pfet_01v8 L=0.15 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMGIN1 GI ENB VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XMGIN2 GI CKB VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XMGDP1 gdp ENB VDPWR VDPWR sky130_fd_pr__pfet_01v8 L=0.15 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMGDP2 GD AGG_CLK gdp VDPWR sky130_fd_pr__pfet_01v8 L=0.15 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0
++ sd=0 mult=1
+XMGDN1 GD ENB VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XMGDN2 GD AGG_CLK VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XRL X VDPWR VGND sky130_fd_pr__res_xhigh_po_0p69 L=7.3 mult=1
+XMINJ X GI SUBI VGND sky130_fd_pr__nfet_01v8 L=0.15 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMDUM X GD D VGND sky130_fd_pr__nfet_01v8 L=0.15 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XRDUM VGND D sky130_fd_pr__res_generic_po W=1 L=15
+XMP CKB AGG_CLK VDPWR VDPWR sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0
++ sd=0 mult=1
+XMN CKB AGG_CLK VGND VGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.65 nf=1 ad=0.1885 as=0.1885 pd=1.88 ps=1.88 nrd=0.446153846153846
++ nrs=0.446153846153846 sa=0 sb=0 sd=0 mult=1
+XMP1 ENB EN VDPWR VDPWR sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=1
+XMN1 ENB EN VGND VGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.65 nf=1 ad=0.1885 as=0.1885 pd=1.88 ps=1.88 nrd=0.446153846153846
++ nrs=0.446153846153846 sa=0 sb=0 sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  ELAD1_TGA.sym # of pins=6
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_TGA/schematic/ELAD1_TGA.sym
+** sch_path: /foss/designs/ELAD-1/cells/ELAD1_TGA/schematic/ELAD1_TGA.sch
+.subckt ELAD1_TGA A B EN ENB VDPWR VGND
+*.PININFO A:B B:B EN:B ENB:B VDPWR:B VGND:B
+XMP A ENB B VDPWR sky130_fd_pr__pfet_01v8_lvt L=0.35 W=12 nf=1 ad=3.48 as=3.48 pd=24.58 ps=24.58 nrd=0.0241666666666667
++ nrs=0.0241666666666667 sa=0 sb=0 sd=0 mult=1
+XMN A EN B VGND sky130_fd_pr__nfet_01v8_lvt L=0.15 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725 nrs=0.0725 sa=0 sb=0 sd=0
++ mult=1
+.ends
+
+
+* expanding   symbol:  ELAD1_TGB.sym # of pins=6
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_TGB/schematic/ELAD1_TGB.sym
+** sch_path: /foss/designs/ELAD-1/cells/ELAD1_TGB/schematic/ELAD1_TGB.sch
+.subckt ELAD1_TGB A B EN ENB VDPWR VGND
+*.PININFO A:B B:B EN:B ENB:B VDPWR:B VGND:B
+XMP A ENB B VDPWR sky130_fd_pr__pfet_01v8 L=0.15 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1
+XMN A EN B VGND sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  ELAD1_CLAMP.sym # of pins=3
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_CLAMP/schematic/ELAD1_CLAMP.sym
+** sch_path: /foss/designs/ELAD-1/cells/ELAD1_CLAMP/schematic/ELAD1_CLAMP.sch
+.subckt ELAD1_CLAMP NODE CLR VGND
+*.PININFO NODE:B CLR:B VGND:B
+XM NODE CLR VGND VGND sky130_fd_pr__nfet_01v8 L=1 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  ELAD1_TSW.sym # of pins=6
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_TSW/schematic/ELAD1_TSW.sym
+** sch_path: /foss/designs/ELAD-1/cells/ELAD1_TSW/schematic/ELAD1_TSW.sch
+.subckt ELAD1_TSW A B EN ENB VDPWR VGND
+*.PININFO A:B B:B EN:B ENB:B VDPWR:B VGND:B
+x1 A M EN ENB VDPWR VGND ELAD1_TGA
+x2 M B EN ENB VDPWR VGND ELAD1_TGA
+XMN1 M ENB VGND VGND sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=1
+.ends
+
+
+* expanding   symbol:  ELAD1_INV.sym # of pins=4
+** sym_path: /foss/designs/ELAD-1/cells/ELAD1_INV/schematic/ELAD1_INV.sym
+** sch_path: /foss/designs/ELAD-1/cells/ELAD1_INV/schematic/ELAD1_INV.sch
+.subckt ELAD1_INV A Y VDPWR VGND
+*.PININFO A:B Y:B VDPWR:B VGND:B
+XMP Y A VDPWR VDPWR sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=1
+XMN Y A VGND VGND sky130_fd_pr__nfet_01v8 L=0.15 W=0.65 nf=1 ad=0.1885 as=0.1885 pd=1.88 ps=1.88 nrd=0.446153846153846
++ nrs=0.446153846153846 sa=0 sb=0 sd=0 mult=1
+.ends
+

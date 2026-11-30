@@ -1,0 +1,836 @@
+
+Magic 8.3 revision 684 - Compiled on Tue Sep 22 03:44:29 PM CEST 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "run.tcl" from command line.
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 6.0
+Library name: LIB
+Reading "$$$CONTEXT_INFO$$$".
+Reading "pfet$4".
+Reading "vias_gen$143".
+Reading "vias_gen$1$2".
+Reading "vias_gen$3$13".
+Reading "vias_gen$2$22".
+Reading "vias_gen$5$14".
+Reading "nfet$7".
+Reading "ELAD1_TGA".
+Reading "nfet$4".
+Reading "vias_gen$4$19".
+Reading "pfet$3".
+Reading "nfet_1_0.65$3".
+Reading "vias_gen$2$19".
+Reading "vias_gen$138".
+Reading "vias_gen$145".
+Reading "vias_gen$2$24".
+Reading "nfet$9".
+Reading "vias_gen$6$6".
+Reading "vias_gen$8$7".
+Reading "vias_gen$2$23".
+Reading "vias_gen$144".
+Reading "nfet$8".
+Reading "pfet$5".
+Reading "vias_gen$1$3".
+Reading "ELAD1_CLAMP".
+Reading "ELAD1_INV".
+Reading "ELAD1_TSW".
+Reading "ELAD1_TGB".
+Reading "res_poly$1".
+Reading "vias_gen$28".
+Reading "vias_gen$26".
+Reading "vias_gen$16".
+Reading "vias_gen$25".
+Reading "vias_gen$23".
+Reading "vias_gen$14".
+Reading "vias_gen$21".
+Reading "vias_gen$20".
+Reading "vias_gen$18".
+Reading "vias_gen$12".
+Reading "vias_gen$11".
+Reading "vias_gen$10".
+Reading "vias_gen$8".
+Reading "vias_gen$7".
+Reading "vias_gen$6".
+Reading "vias_gen$3".
+Reading "vias_gen$70".
+Reading "NMOS".
+Reading "res_poly".
+Reading "NORN".
+Reading "NORP".
+Reading "pfet".
+Reading "nfet".
+Reading "vias_gen$24".
+Reading "vias_gen$31".
+Reading "vias_gen$32".
+Reading "vias_gen$33".
+Reading "vias_gen$9".
+Reading "vias_gen$11$19".
+Reading "vias_gen$135".
+Reading "vias_gen$10$19".
+Reading "vias_gen$12$11".
+Reading "vias_gen$13".
+Reading "vias_gen$14$2".
+Reading "res_poly$13".
+Reading "nfet__4_0.15$3".
+Reading "nfet__4_0.15$1$2".
+Reading "vias_gen$137".
+Reading "vias_gen$5".
+Reading "vias_gen$2".
+Reading "guard_ring".
+Reading "guard_ring_gen$20".
+Reading "nfet__4_0.15$1".
+Reading "vias_gen$1".
+Reading "nfet__4_0.15$2".
+Reading "nfet__4_0.15$1$1".
+Reading "vias_gen$6$4".
+Reading "nfet__4_0.15".
+Reading "vias_gen$3$10".
+Reading "nfet__4_0.15$2$1".
+Reading "nfet__4_0.15$1$1$1".
+Reading "nfet__4_0.15$2$1$1".
+Reading "nfet__4_0.15$1$1$1$1".
+Reading "vias_gen$5$10".
+Reading "vias_gen$139".
+Reading "nfet_1_2".
+Reading "nfet_1_2$1".
+Reading "nfet_1_2$2".
+Reading "nfet_1_2$1$1".
+Reading "nfet_1_2$2$1".
+Reading "nfet_1_2$1$1$1".
+Reading "nfet_1_2$3".
+Reading "nfet_1_2$1$2".
+Reading "nfet_1_2$2$2".
+Reading "nfet_1_2$1$1$2".
+Reading "nfet_1_2$2$1$1".
+Reading "nfet_1_2$1$1$1$1".
+Reading "vias_gen$3$11".
+Reading "guard_ring_gen$21".
+Reading "vias_gen$4$20".
+Reading "vias_gen$6$5".
+Reading "vias_gen$7$3".
+Reading "vias_gen$5$11".
+Reading "vias_gen$140".
+Reading "nfet_1_2$4".
+Reading "nfet_1_2$1$6".
+Reading "nfet_1_2$2$6".
+Reading "nfet_1_2$1$1$6".
+Reading "nfet_1_2$2$1$5".
+Reading "nfet_1_2$1$1$1$5".
+Reading "nfet_1_2$3$4".
+Reading "nfet_1_2$1$2$4".
+Reading "nfet_1_2$2$2$4".
+Reading "nfet_1_2$1$1$2$4".
+Reading "nfet_1_2$2$1$1$4".
+Reading "nfet_1_2$1$1$1$1$4".
+Reading "vias_gen$3$12".
+Reading "guard_ring_gen$22".
+Reading "vias_gen$4$21".
+Reading "vias_gen$5$12".
+Reading "guard_ring_gen$1$3".
+Reading "guard_ring_gen$24".
+Reading "vias_gen$12$13".
+Reading "vias_gen$2$20".
+Reading "nfet_pair_cc$2$1$1".
+Reading "nfet_pair_cc$1$1$1$1$1$1$1$1".
+Reading "nfet_pair_cc$1$1$1$1$2$1$1".
+Reading "nfet_pair_cc$1$1$1$2$1$1".
+Reading "nfet_pair_cc$1$1$2$1$1".
+Reading "nfet_pair_cc$1$2$1$1".
+Reading "nfet_pair_cc$1$1$1$2$1".
+Reading "nfet_pair_cc$1$1$2$1".
+Reading "nfet_pair_cc$1$1$1$2".
+Reading "nfet_pair_cc$1$1$2".
+Reading "nfet_pair_cc$1$1$1".
+Reading "nfet_pair_cc$1$1".
+Reading "nfet_pair_cc$1$1$2$1$2".
+Reading "nfet_pair_cc$1$1$1$2$1$2".
+Reading "nfet_pair_cc$1$1$2$1$1$1".
+Reading "nfet_pair_cc$1$1$1$2$1$1$1".
+Reading "vias_gen$9$5".
+Reading "vias_gen$4$22".
+Reading "nfet_pair_cc$1$1$1$1$1$1$1".
+Reading "nfet_pair_cc$1$1$1$1$2$1".
+Reading "nfet_pair_cc$1$1$1$1$1$1".
+Reading "nfet_pair_cc$1$1$1$1$2".
+Reading "nfet_pair_cc$1$1$1$1$1".
+Reading "nfet_pair_cc$1$1$1$1".
+Reading "vias_gen$141".
+Reading "vias_gen$10$21".
+Reading "vias_gen$15".
+Reading "nfet_pair_cc$2$1".
+Reading "nfet_pair_cc$1$2$1".
+Reading "nfet_pair_cc$2".
+Reading "vias_gen$11$21".
+Reading "nfet_pair_cc$1$2".
+Reading "nfet_pair_cc$1".
+Reading "nfet_pair_cc".
+Reading "nfet_pair_cc$1$2$1$1$1".
+Reading "nfet_pair_cc$2$1$1$1".
+Reading "nfet_pair_cc$2$1$2".
+Reading "nfet_pair_cc$1$2$1$2".
+Reading "nfet_pair_cc$1$1$1$1$2$1$1$1".
+Reading "nfet_pair_cc$1$1$1$1$1$1$1$1$1".
+Reading "nfet_pair_cc$1$1$1$1$2$1$2".
+Reading "nfet_pair_cc$1$1$1$1$1$1$1$2".
+Reading "nfet_pair_cc$1$1$1$2$1$1$1$4".
+Reading "nfet_pair_cc$1$1$2$1$1$1$4".
+Reading "nfet_pair_cc$1$1$1$2$1$2$4".
+Reading "nfet_pair_cc$1$1$2$1$2$4".
+Reading "nfet_pair_cc$1$1$6".
+Reading "nfet_pair_cc$1$1$1$6".
+Reading "nfet_pair_cc$1$1$2$5".
+Reading "nfet_pair_cc$1$1$1$2$5".
+Reading "nfet_pair_cc$1$1$2$1$6".
+Reading "nfet_pair_cc$1$1$1$2$1$6".
+Reading "nfet_pair_cc$1$2$1$1$5".
+Reading "nfet_pair_cc$1$1$2$1$1$5".
+Reading "nfet_pair_cc$1$1$1$2$1$1$5".
+Reading "nfet_pair_cc$1$1$1$1$2$1$1$5".
+Reading "nfet_pair_cc$1$1$1$1$1$1$1$1$5".
+Reading "nfet_pair_cc$2$1$1$5".
+Reading "vias_gen$2$21".
+Reading "vias_gen$12$14".
+Reading "guard_ring_gen$25".
+Reading "guard_ring_gen$1$4".
+Reading "vias_gen$5$13".
+Reading "nfet_pair_cc$1$1$1$1$1$5".
+Reading "vias_gen$142".
+Reading "nfet_pair_cc$1$1$1$1$2$5".
+Reading "vias_gen$9$6".
+Reading "vias_gen$10$22".
+Reading "nfet_pair_cc$1$1$1$1$1$1$5".
+Reading "nfet_pair_cc$1$1$1$1$2$1$6".
+Reading "nfet_pair_cc$1$1$1$1$1$1$1$6".
+Reading "vias_gen$4$23".
+Reading "nfet_pair_cc$1$1$1$1$6".
+Reading "nfet_pair_cc$2$5".
+Reading "nfet_pair_cc$1$2$1$6".
+Reading "nfet_pair_cc$6".
+Reading "nfet_pair_cc$1$6".
+Reading "nfet_pair_cc$2$1$6".
+Reading "vias_gen$11$22".
+Reading "vias_gen$15$4".
+Reading "nfet_pair_cc$1$2$5".
+Reading "nfet_pair_cc$1$2$1$1$1$4".
+Reading "nfet_pair_cc$2$1$1$1$4".
+Reading "nfet_pair_cc$1$2$1$2$4".
+Reading "nfet_pair_cc$2$1$2$4".
+Reading "nfet_pair_cc$1$1$1$1$2$1$1$1$4".
+Reading "nfet_pair_cc$1$1$1$1$2$1$2$4".
+Reading "nfet_pair_cc$1$1$1$1$1$1$1$2$4".
+Reading "nfet_pair_cc$1$1$1$1$1$1$1$1$1$4".
+Reading "res_poly$14".
+Reading "vias_gen$146".
+Reading "vias_gen$1$5".
+Reading "vias_gen$2$25".
+Reading "nfet_tap".
+Reading "nfet_tap$1".
+Reading "nfet_tap$2".
+Reading "vias_gen$5$15".
+Reading "vias_gen$3$14".
+Reading "vias_gen$6$7".
+Reading "vias_gen$7$4".
+Reading "vias_gen$4$25".
+Reading "guard_ring_gen$26".
+Reading "vias_gen$10$23".
+Reading "res_poly$15".
+Reading "MVIC".
+Reading "vias_gen$147".
+Reading "guard_ring_gen$27".
+Reading "vias_gen$1$6".
+Reading "vias_gen$4$26".
+Reading "vias_gen$5$16".
+Reading "vias_gen$6$8".
+Reading "vias_gen$8$8".
+Reading "vias_gen$11$23".
+Reading "ELAD1_ANALOG_SELECTOR".
+Reading "vias_gen$95".
+Reading "guard_ring_gen".
+Reading "vias_gen$93".
+Reading "vias_gen$92".
+Reading "vias_gen$91".
+Reading "vias_gen$90".
+Reading "vias_gen$64".
+Reading "ELAD1_AGGRESSOR".
+Reading "vias_gen$62".
+Reading "vias_gen$61".
+Reading "vias_gen$60".
+Reading "vias_gen$56".
+Reading "vias_gen$48".
+Reading "vias_gen$55".
+Reading "vias_gen".
+Reading "vias_gen$47".
+Reading "vias_gen$53".
+Reading "vias_gen$50".
+Reading "vias_gen$49".
+Reading "vias_gen$51".
+Reading "ELAD1_HEATER".
+Reading "ELAD1_MIRROR_CC".
+Reading "ELAD1_MIRROR_GROUPED".
+Reading "ELAD1_PAIR_CC".
+Reading "ELAD1_PAIR_GROUPED".
+Reading "ELAD1_VICTIM_BASELINE".
+Reading "ELAD1_VICTIM_GUARDED".
+Reading "ELAD1_ANALOG_CORE".
+Extracting vias_gen$91 into vias_gen$91.ext:
+Processing vias_gen$91
+Extracting vias_gen$53 into vias_gen$53.ext:
+Processing vias_gen$53
+Extracting vias_gen$93 into vias_gen$93.ext:
+Processing vias_gen$93
+Extracting vias_gen$48 into vias_gen$48.ext:
+Processing vias_gen$48
+Extracting vias_gen$64 into vias_gen$64.ext:
+Processing vias_gen$64
+Extracting vias_gen$9 into vias_gen$9.ext:
+Processing vias_gen$9
+Extracting vias_gen$12$11 into vias_gen$12$11.ext:
+Processing vias_gen$12$11
+Extracting vias_gen$14$2 into vias_gen$14$2.ext:
+Processing vias_gen$14$2
+Extracting vias_gen$13 into vias_gen$13.ext:
+Processing vias_gen$13
+Extracting vias_gen$11$19 into vias_gen$11$19.ext:
+Processing vias_gen$11$19
+Extracting vias_gen$8$7 into vias_gen$8$7.ext:
+Processing vias_gen$8$7
+Extracting vias_gen$6$6 into vias_gen$6$6.ext:
+Processing vias_gen$6$6
+Extracting nfet$9 into nfet$9.ext:
+Processing nfet$9
+Extracting vias_gen$2$24 into vias_gen$2$24.ext:
+Processing vias_gen$2$24
+Extracting vias_gen$145 into vias_gen$145.ext:
+Processing vias_gen$145
+Extracting nfet$7 into nfet$7.ext:
+Processing nfet$7
+Extracting vias_gen$5$14 into vias_gen$5$14.ext:
+Processing vias_gen$5$14
+Extracting vias_gen$2$22 into vias_gen$2$22.ext:
+Processing vias_gen$2$22
+Extracting vias_gen$3$13 into vias_gen$3$13.ext:
+Processing vias_gen$3$13
+Extracting vias_gen$1$2 into vias_gen$1$2.ext:
+Processing vias_gen$1$2
+Extracting vias_gen$143 into vias_gen$143.ext:
+Processing vias_gen$143
+Extracting pfet$4 into pfet$4.ext:
+Processing pfet$4
+Extracting ELAD1_TGA into ELAD1_TGA.ext:
+Processing ELAD1_TGA
+Extracting ELAD1_TSW into ELAD1_TSW.ext:
+Processing ELAD1_TSW
+Extracting vias_gen$10$19 into vias_gen$10$19.ext:
+Processing vias_gen$10$19
+Extracting nfet$4 into nfet$4.ext:
+Processing nfet$4
+Extracting ELAD1_CLAMP into ELAD1_CLAMP.ext:
+Processing ELAD1_CLAMP
+Extracting vias_gen$135 into vias_gen$135.ext:
+Processing vias_gen$135
+Extracting vias_gen$138 into vias_gen$138.ext:
+Processing vias_gen$138
+Extracting vias_gen$2$19 into vias_gen$2$19.ext:
+Processing vias_gen$2$19
+Extracting nfet_1_0.65$3 into nfet_1_0.65$3.ext:
+Processing nfet_1_0.65$3
+Extracting pfet$3 into pfet$3.ext:
+Processing pfet$3
+Extracting vias_gen$4$19 into vias_gen$4$19.ext:
+Processing vias_gen$4$19
+Extracting ELAD1_INV into ELAD1_INV.ext:
+Processing ELAD1_INV
+Extracting vias_gen$1$3 into vias_gen$1$3.ext:
+Processing vias_gen$1$3
+Extracting pfet$5 into pfet$5.ext:
+Processing pfet$5
+Extracting nfet$8 into nfet$8.ext:
+Processing nfet$8
+Extracting vias_gen$144 into vias_gen$144.ext:
+Processing vias_gen$144
+Extracting vias_gen$2$23 into vias_gen$2$23.ext:
+Processing vias_gen$2$23
+Extracting ELAD1_TGB into ELAD1_TGB.ext:
+Processing ELAD1_TGB
+Extracting ELAD1_ANALOG_SELECTOR into ELAD1_ANALOG_SELECTOR.ext:
+Processing ELAD1_ANALOG_SELECTOR
+Extracting vias_gen$55 into vias_gen$55.ext:
+Processing vias_gen$55
+Extracting vias_gen$61 into vias_gen$61.ext:
+Processing vias_gen$61
+Extracting vias_gen into vias_gen.ext:
+Processing vias_gen
+Extracting vias_gen$49 into vias_gen$49.ext:
+Processing vias_gen$49
+Extracting vias_gen$51 into vias_gen$51.ext:
+Processing vias_gen$51
+Extracting vias_gen$5$13 into vias_gen$5$13.ext:
+Processing vias_gen$5$13
+Extracting vias_gen$12$14 into vias_gen$12$14.ext:
+Processing vias_gen$12$14
+Extracting nfet_pair_cc$1$1$1$1$1$1$1$1$1$4 into nfet_pair_cc$1$1$1$1$1$1$1$1$1$4.ext:
+Processing nfet_pair_cc$1$1$1$1$1$1$1$1$1$4
+Extracting vias_gen$2$21 into vias_gen$2$21.ext:
+Processing vias_gen$2$21
+Extracting nfet_pair_cc$1$1$1$1$1$1$1$2$4 into nfet_pair_cc$1$1$1$1$1$1$1$2$4.ext:
+Processing nfet_pair_cc$1$1$1$1$1$1$1$2$4
+Extracting nfet_pair_cc$1$1$1$1$2$1$2$4 into nfet_pair_cc$1$1$1$1$2$1$2$4.ext:
+Processing nfet_pair_cc$1$1$1$1$2$1$2$4
+Extracting nfet_pair_cc$1$1$1$1$2$1$1$1$4 into nfet_pair_cc$1$1$1$1$2$1$1$1$4.ext:
+Processing nfet_pair_cc$1$1$1$1$2$1$1$1$4
+Extracting vias_gen$9$6 into vias_gen$9$6.ext:
+Processing vias_gen$9$6
+Extracting vias_gen$10$22 into vias_gen$10$22.ext:
+Processing vias_gen$10$22
+Extracting nfet_pair_cc$2$1$2$4 into nfet_pair_cc$2$1$2$4.ext:
+Processing nfet_pair_cc$2$1$2$4
+Extracting nfet_pair_cc$1$2$1$2$4 into nfet_pair_cc$1$2$1$2$4.ext:
+Processing nfet_pair_cc$1$2$1$2$4
+Extracting nfet_pair_cc$2$1$1$1$4 into nfet_pair_cc$2$1$1$1$4.ext:
+Processing nfet_pair_cc$2$1$1$1$4
+Extracting vias_gen$142 into vias_gen$142.ext:
+Processing vias_gen$142
+Extracting vias_gen$11$22 into vias_gen$11$22.ext:
+Processing vias_gen$11$22
+Extracting nfet_pair_cc$1$2$1$1$1$4 into nfet_pair_cc$1$2$1$1$1$4.ext:
+Processing nfet_pair_cc$1$2$1$1$1$4
+Extracting nfet_pair_cc$1$2$5 into nfet_pair_cc$1$2$5.ext:
+Processing nfet_pair_cc$1$2$5
+Extracting vias_gen$15$4 into vias_gen$15$4.ext:
+Processing vias_gen$15$4
+Extracting nfet_pair_cc$2$1$6 into nfet_pair_cc$2$1$6.ext:
+Processing nfet_pair_cc$2$1$6
+Extracting nfet_pair_cc$1$6 into nfet_pair_cc$1$6.ext:
+Processing nfet_pair_cc$1$6
+Extracting nfet_pair_cc$6 into nfet_pair_cc$6.ext:
+Processing nfet_pair_cc$6
+Extracting nfet_pair_cc$1$2$1$6 into nfet_pair_cc$1$2$1$6.ext:
+Processing nfet_pair_cc$1$2$1$6
+Extracting nfet_pair_cc$2$5 into nfet_pair_cc$2$5.ext:
+Processing nfet_pair_cc$2$5
+Extracting nfet_pair_cc$1$1$1$1$6 into nfet_pair_cc$1$1$1$1$6.ext:
+Processing nfet_pair_cc$1$1$1$1$6
+Extracting vias_gen$4$23 into vias_gen$4$23.ext:
+Processing vias_gen$4$23
+Extracting nfet_pair_cc$1$1$1$1$1$1$1$6 into nfet_pair_cc$1$1$1$1$1$1$1$6.ext:
+Processing nfet_pair_cc$1$1$1$1$1$1$1$6
+Extracting nfet_pair_cc$1$1$1$1$2$1$6 into nfet_pair_cc$1$1$1$1$2$1$6.ext:
+Processing nfet_pair_cc$1$1$1$1$2$1$6
+Extracting nfet_pair_cc$1$1$1$1$1$1$5 into nfet_pair_cc$1$1$1$1$1$1$5.ext:
+Processing nfet_pair_cc$1$1$1$1$1$1$5
+Extracting nfet_pair_cc$1$1$1$1$2$5 into nfet_pair_cc$1$1$1$1$2$5.ext:
+Processing nfet_pair_cc$1$1$1$1$2$5
+Extracting nfet_pair_cc$1$1$1$1$1$5 into nfet_pair_cc$1$1$1$1$1$5.ext:
+Processing nfet_pair_cc$1$1$1$1$1$5
+Extracting guard_ring_gen$1$4 into guard_ring_gen$1$4.ext:
+Processing guard_ring_gen$1$4
+Extracting guard_ring_gen$25 into guard_ring_gen$25.ext:
+Processing guard_ring_gen$25
+Extracting nfet_pair_cc$2$1$1$5 into nfet_pair_cc$2$1$1$5.ext:
+Processing nfet_pair_cc$2$1$1$5
+Extracting nfet_pair_cc$1$1$1$1$1$1$1$1$5 into nfet_pair_cc$1$1$1$1$1$1$1$1$5.ext:
+Processing nfet_pair_cc$1$1$1$1$1$1$1$1$5
+Extracting nfet_pair_cc$1$1$1$1$2$1$1$5 into nfet_pair_cc$1$1$1$1$2$1$1$5.ext:
+Processing nfet_pair_cc$1$1$1$1$2$1$1$5
+Extracting nfet_pair_cc$1$1$1$2$1$1$5 into nfet_pair_cc$1$1$1$2$1$1$5.ext:
+Processing nfet_pair_cc$1$1$1$2$1$1$5
+Extracting nfet_pair_cc$1$1$2$1$1$5 into nfet_pair_cc$1$1$2$1$1$5.ext:
+Processing nfet_pair_cc$1$1$2$1$1$5
+Extracting nfet_pair_cc$1$2$1$1$5 into nfet_pair_cc$1$2$1$1$5.ext:
+Processing nfet_pair_cc$1$2$1$1$5
+Extracting nfet_pair_cc$1$1$1$2$1$6 into nfet_pair_cc$1$1$1$2$1$6.ext:
+Processing nfet_pair_cc$1$1$1$2$1$6
+Extracting nfet_pair_cc$1$1$2$1$6 into nfet_pair_cc$1$1$2$1$6.ext:
+Processing nfet_pair_cc$1$1$2$1$6
+Extracting nfet_pair_cc$1$1$1$2$5 into nfet_pair_cc$1$1$1$2$5.ext:
+Processing nfet_pair_cc$1$1$1$2$5
+Extracting nfet_pair_cc$1$1$2$5 into nfet_pair_cc$1$1$2$5.ext:
+Processing nfet_pair_cc$1$1$2$5
+Extracting nfet_pair_cc$1$1$1$6 into nfet_pair_cc$1$1$1$6.ext:
+Processing nfet_pair_cc$1$1$1$6
+Extracting nfet_pair_cc$1$1$6 into nfet_pair_cc$1$1$6.ext:
+Processing nfet_pair_cc$1$1$6
+Extracting nfet_pair_cc$1$1$2$1$2$4 into nfet_pair_cc$1$1$2$1$2$4.ext:
+Processing nfet_pair_cc$1$1$2$1$2$4
+Extracting nfet_pair_cc$1$1$1$2$1$2$4 into nfet_pair_cc$1$1$1$2$1$2$4.ext:
+Processing nfet_pair_cc$1$1$1$2$1$2$4
+Extracting nfet_pair_cc$1$1$2$1$1$1$4 into nfet_pair_cc$1$1$2$1$1$1$4.ext:
+Processing nfet_pair_cc$1$1$2$1$1$1$4
+Extracting nfet_pair_cc$1$1$1$2$1$1$1$4 into nfet_pair_cc$1$1$1$2$1$1$1$4.ext:
+Processing nfet_pair_cc$1$1$1$2$1$1$1$4
+Extracting ELAD1_PAIR_GROUPED into ELAD1_PAIR_GROUPED.ext:
+Processing ELAD1_PAIR_GROUPED
+Extracting vias_gen$50 into vias_gen$50.ext:
+Processing vias_gen$50
+Extracting vias_gen$2$20 into vias_gen$2$20.ext:
+Processing vias_gen$2$20
+Extracting nfet_pair_cc$1$1$1$1$1$1$1$2 into nfet_pair_cc$1$1$1$1$1$1$1$2.ext:
+Processing nfet_pair_cc$1$1$1$1$1$1$1$2
+Extracting nfet_pair_cc$1$1$1$1$2$1$2 into nfet_pair_cc$1$1$1$1$2$1$2.ext:
+Processing nfet_pair_cc$1$1$1$1$2$1$2
+Extracting vias_gen$10$21 into vias_gen$10$21.ext:
+Processing vias_gen$10$21
+Extracting nfet_pair_cc$1$1$1$1$1$1$1$1$1 into nfet_pair_cc$1$1$1$1$1$1$1$1$1.ext:
+Processing nfet_pair_cc$1$1$1$1$1$1$1$1$1
+Extracting nfet_pair_cc$1$1$1$1$2$1$1$1 into nfet_pair_cc$1$1$1$1$2$1$1$1.ext:
+Processing nfet_pair_cc$1$1$1$1$2$1$1$1
+Extracting vias_gen$12$13 into vias_gen$12$13.ext:
+Processing vias_gen$12$13
+Extracting vias_gen$9$5 into vias_gen$9$5.ext:
+Processing vias_gen$9$5
+Extracting vias_gen$5$12 into vias_gen$5$12.ext:
+Processing vias_gen$5$12
+Extracting nfet_pair_cc$1$2$1$2 into nfet_pair_cc$1$2$1$2.ext:
+Processing nfet_pair_cc$1$2$1$2
+Extracting nfet_pair_cc$2$1$2 into nfet_pair_cc$2$1$2.ext:
+Processing nfet_pair_cc$2$1$2
+Extracting nfet_pair_cc$2$1$1$1 into nfet_pair_cc$2$1$1$1.ext:
+Processing nfet_pair_cc$2$1$1$1
+Extracting nfet_pair_cc$1$2$1$1$1 into nfet_pair_cc$1$2$1$1$1.ext:
+Processing nfet_pair_cc$1$2$1$1$1
+Extracting vias_gen$141 into vias_gen$141.ext:
+Processing vias_gen$141
+Extracting vias_gen$11$21 into vias_gen$11$21.ext:
+Processing vias_gen$11$21
+Extracting nfet_pair_cc into nfet_pair_cc.ext:
+Processing nfet_pair_cc
+Extracting nfet_pair_cc$1 into nfet_pair_cc$1.ext:
+Processing nfet_pair_cc$1
+Extracting nfet_pair_cc$1$2 into nfet_pair_cc$1$2.ext:
+Processing nfet_pair_cc$1$2
+Extracting nfet_pair_cc$2 into nfet_pair_cc$2.ext:
+Processing nfet_pair_cc$2
+Extracting nfet_pair_cc$1$2$1 into nfet_pair_cc$1$2$1.ext:
+Processing nfet_pair_cc$1$2$1
+Extracting vias_gen$4$22 into vias_gen$4$22.ext:
+Processing vias_gen$4$22
+Extracting nfet_pair_cc$2$1 into nfet_pair_cc$2$1.ext:
+Processing nfet_pair_cc$2$1
+Extracting vias_gen$15 into vias_gen$15.ext:
+Processing vias_gen$15
+Extracting nfet_pair_cc$1$1$1$1 into nfet_pair_cc$1$1$1$1.ext:
+Processing nfet_pair_cc$1$1$1$1
+Extracting nfet_pair_cc$1$1$1$1$1 into nfet_pair_cc$1$1$1$1$1.ext:
+Processing nfet_pair_cc$1$1$1$1$1
+Extracting nfet_pair_cc$1$1$1$1$2 into nfet_pair_cc$1$1$1$1$2.ext:
+Processing nfet_pair_cc$1$1$1$1$2
+Extracting nfet_pair_cc$1$1$1$1$1$1 into nfet_pair_cc$1$1$1$1$1$1.ext:
+Processing nfet_pair_cc$1$1$1$1$1$1
+Extracting nfet_pair_cc$1$1$1$1$2$1 into nfet_pair_cc$1$1$1$1$2$1.ext:
+Processing nfet_pair_cc$1$1$1$1$2$1
+Extracting nfet_pair_cc$1$1$1$1$1$1$1 into nfet_pair_cc$1$1$1$1$1$1$1.ext:
+Processing nfet_pair_cc$1$1$1$1$1$1$1
+Extracting nfet_pair_cc$1$1$1$2$1$1$1 into nfet_pair_cc$1$1$1$2$1$1$1.ext:
+Processing nfet_pair_cc$1$1$1$2$1$1$1
+Extracting nfet_pair_cc$1$1$2$1$1$1 into nfet_pair_cc$1$1$2$1$1$1.ext:
+Processing nfet_pair_cc$1$1$2$1$1$1
+Extracting nfet_pair_cc$1$1$1$2$1$2 into nfet_pair_cc$1$1$1$2$1$2.ext:
+Processing nfet_pair_cc$1$1$1$2$1$2
+Extracting nfet_pair_cc$1$1$2$1$2 into nfet_pair_cc$1$1$2$1$2.ext:
+Processing nfet_pair_cc$1$1$2$1$2
+Extracting nfet_pair_cc$1$1 into nfet_pair_cc$1$1.ext:
+Processing nfet_pair_cc$1$1
+Extracting nfet_pair_cc$1$1$1 into nfet_pair_cc$1$1$1.ext:
+Processing nfet_pair_cc$1$1$1
+Extracting nfet_pair_cc$1$1$2 into nfet_pair_cc$1$1$2.ext:
+Processing nfet_pair_cc$1$1$2
+Extracting nfet_pair_cc$1$1$1$2 into nfet_pair_cc$1$1$1$2.ext:
+Processing nfet_pair_cc$1$1$1$2
+Extracting nfet_pair_cc$1$1$2$1 into nfet_pair_cc$1$1$2$1.ext:
+Processing nfet_pair_cc$1$1$2$1
+Extracting nfet_pair_cc$1$1$1$2$1 into nfet_pair_cc$1$1$1$2$1.ext:
+Processing nfet_pair_cc$1$1$1$2$1
+Extracting nfet_pair_cc$1$2$1$1 into nfet_pair_cc$1$2$1$1.ext:
+Processing nfet_pair_cc$1$2$1$1
+Extracting nfet_pair_cc$1$1$2$1$1 into nfet_pair_cc$1$1$2$1$1.ext:
+Processing nfet_pair_cc$1$1$2$1$1
+Extracting nfet_pair_cc$1$1$1$2$1$1 into nfet_pair_cc$1$1$1$2$1$1.ext:
+Processing nfet_pair_cc$1$1$1$2$1$1
+Extracting nfet_pair_cc$1$1$1$1$2$1$1 into nfet_pair_cc$1$1$1$1$2$1$1.ext:
+Processing nfet_pair_cc$1$1$1$1$2$1$1
+Extracting nfet_pair_cc$1$1$1$1$1$1$1$1 into nfet_pair_cc$1$1$1$1$1$1$1$1.ext:
+Processing nfet_pair_cc$1$1$1$1$1$1$1$1
+Extracting nfet_pair_cc$2$1$1 into nfet_pair_cc$2$1$1.ext:
+Processing nfet_pair_cc$2$1$1
+Extracting guard_ring_gen$24 into guard_ring_gen$24.ext:
+Processing guard_ring_gen$24
+Extracting guard_ring_gen$1$3 into guard_ring_gen$1$3.ext:
+Processing guard_ring_gen$1$3
+Extracting ELAD1_PAIR_CC into ELAD1_PAIR_CC.ext:
+Processing ELAD1_PAIR_CC
+Extracting vias_gen$56 into vias_gen$56.ext:
+Processing vias_gen$56
+Extracting vias_gen$47 into vias_gen$47.ext:
+Processing vias_gen$47
+Extracting vias_gen$92 into vias_gen$92.ext:
+Processing vias_gen$92
+Extracting guard_ring_gen$26 into guard_ring_gen$26.ext:
+Processing guard_ring_gen$26
+Extracting vias_gen$4$25 into vias_gen$4$25.ext:
+Processing vias_gen$4$25
+Extracting vias_gen$7$4 into vias_gen$7$4.ext:
+Processing vias_gen$7$4
+Extracting vias_gen$6$7 into vias_gen$6$7.ext:
+Processing vias_gen$6$7
+Extracting vias_gen$3$14 into vias_gen$3$14.ext:
+Processing vias_gen$3$14
+Extracting vias_gen$5$15 into vias_gen$5$15.ext:
+Processing vias_gen$5$15
+Extracting nfet_tap$2 into nfet_tap$2.ext:
+Processing nfet_tap$2
+Extracting nfet_tap$1 into nfet_tap$1.ext:
+Processing nfet_tap$1
+Extracting nfet_tap into nfet_tap.ext:
+Processing nfet_tap
+Extracting vias_gen$2$25 into vias_gen$2$25.ext:
+Processing vias_gen$2$25
+Extracting vias_gen$1$5 into vias_gen$1$5.ext:
+Processing vias_gen$1$5
+Extracting vias_gen$146 into vias_gen$146.ext:
+Processing vias_gen$146
+Extracting res_poly$14 into res_poly$14.ext:
+Processing res_poly$14
+Extracting ELAD1_VICTIM_BASELINE into ELAD1_VICTIM_BASELINE.ext:
+Processing ELAD1_VICTIM_BASELINE
+Extracting nfet__4_0.15$1$1$1$1 into nfet__4_0.15$1$1$1$1.ext:
+Processing nfet__4_0.15$1$1$1$1
+Extracting vias_gen$5 into vias_gen$5.ext:
+Processing vias_gen$5
+Extracting nfet__4_0.15$2$1$1 into nfet__4_0.15$2$1$1.ext:
+Processing nfet__4_0.15$2$1$1
+Extracting vias_gen$6$4 into vias_gen$6$4.ext:
+Processing vias_gen$6$4
+Extracting vias_gen$2 into vias_gen$2.ext:
+Processing vias_gen$2
+Extracting nfet__4_0.15$1$1$1 into nfet__4_0.15$1$1$1.ext:
+Processing nfet__4_0.15$1$1$1
+Extracting vias_gen$137 into vias_gen$137.ext:
+Processing vias_gen$137
+Extracting nfet__4_0.15$2$1 into nfet__4_0.15$2$1.ext:
+Processing nfet__4_0.15$2$1
+Extracting vias_gen$3$10 into vias_gen$3$10.ext:
+Processing vias_gen$3$10
+Extracting nfet__4_0.15 into nfet__4_0.15.ext:
+Processing nfet__4_0.15
+Extracting nfet__4_0.15$1$1 into nfet__4_0.15$1$1.ext:
+Processing nfet__4_0.15$1$1
+Extracting nfet__4_0.15$2 into nfet__4_0.15$2.ext:
+Processing nfet__4_0.15$2
+Extracting vias_gen$1 into vias_gen$1.ext:
+Processing vias_gen$1
+Extracting nfet__4_0.15$1 into nfet__4_0.15$1.ext:
+Processing nfet__4_0.15$1
+Extracting guard_ring_gen$20 into guard_ring_gen$20.ext:
+Processing guard_ring_gen$20
+Extracting guard_ring into guard_ring.ext:
+Processing guard_ring
+Extracting nfet__4_0.15$1$2 into nfet__4_0.15$1$2.ext:
+Processing nfet__4_0.15$1$2
+Extracting nfet__4_0.15$3 into nfet__4_0.15$3.ext:
+Processing nfet__4_0.15$3
+Extracting res_poly$13 into res_poly$13.ext:
+Processing res_poly$13
+Extracting ELAD1_HEATER into ELAD1_HEATER.ext:
+Processing ELAD1_HEATER
+Extracting vias_gen$62 into vias_gen$62.ext:
+Processing vias_gen$62
+Extracting res_poly$1 into res_poly$1.ext:
+Processing res_poly$1
+Extracting vias_gen$28 into vias_gen$28.ext:
+Processing vias_gen$28
+Extracting vias_gen$26 into vias_gen$26.ext:
+Processing vias_gen$26
+Extracting vias_gen$16 into vias_gen$16.ext:
+Processing vias_gen$16
+Extracting vias_gen$25 into vias_gen$25.ext:
+Processing vias_gen$25
+Extracting vias_gen$23 into vias_gen$23.ext:
+Processing vias_gen$23
+Extracting vias_gen$14 into vias_gen$14.ext:
+Processing vias_gen$14
+Extracting vias_gen$21 into vias_gen$21.ext:
+Processing vias_gen$21
+Extracting vias_gen$20 into vias_gen$20.ext:
+Processing vias_gen$20
+Extracting vias_gen$18 into vias_gen$18.ext:
+Processing vias_gen$18
+Extracting vias_gen$12 into vias_gen$12.ext:
+Processing vias_gen$12
+Extracting vias_gen$11 into vias_gen$11.ext:
+Processing vias_gen$11
+Extracting vias_gen$10 into vias_gen$10.ext:
+Processing vias_gen$10
+Extracting vias_gen$8 into vias_gen$8.ext:
+Processing vias_gen$8
+Extracting vias_gen$7 into vias_gen$7.ext:
+Processing vias_gen$7
+Extracting vias_gen$6 into vias_gen$6.ext:
+Processing vias_gen$6
+Extracting vias_gen$3 into vias_gen$3.ext:
+Processing vias_gen$3
+Extracting vias_gen$70 into vias_gen$70.ext:
+Processing vias_gen$70
+Extracting NMOS into NMOS.ext:
+Processing NMOS
+Extracting res_poly into res_poly.ext:
+Processing res_poly
+Extracting NORN into NORN.ext:
+Processing NORN
+Extracting NORP into NORP.ext:
+Processing NORP
+Extracting pfet into pfet.ext:
+Processing pfet
+Extracting nfet into nfet.ext:
+Processing nfet
+Extracting vias_gen$24 into vias_gen$24.ext:
+Processing vias_gen$24
+Extracting vias_gen$31 into vias_gen$31.ext:
+Processing vias_gen$31
+Extracting vias_gen$32 into vias_gen$32.ext:
+Processing vias_gen$32
+Extracting vias_gen$33 into vias_gen$33.ext:
+Processing vias_gen$33
+Extracting ELAD1_AGGRESSOR into ELAD1_AGGRESSOR.ext:
+Processing ELAD1_AGGRESSOR
+Extracting vias_gen$60 into vias_gen$60.ext:
+Processing vias_gen$60
+Extracting vias_gen$90 into vias_gen$90.ext:
+Processing vias_gen$90
+Extracting vias_gen$11$23 into vias_gen$11$23.ext:
+Processing vias_gen$11$23
+Extracting vias_gen$6$8 into vias_gen$6$8.ext:
+Processing vias_gen$6$8
+Extracting MVIC into MVIC.ext:
+Processing MVIC
+Extracting vias_gen$8$8 into vias_gen$8$8.ext:
+Processing vias_gen$8$8
+Extracting vias_gen$4$26 into vias_gen$4$26.ext:
+Processing vias_gen$4$26
+Extracting vias_gen$10$23 into vias_gen$10$23.ext:
+Processing vias_gen$10$23
+Extracting vias_gen$5$16 into vias_gen$5$16.ext:
+Processing vias_gen$5$16
+Extracting vias_gen$147 into vias_gen$147.ext:
+Processing vias_gen$147
+Extracting res_poly$15 into res_poly$15.ext:
+Processing res_poly$15
+Extracting vias_gen$1$6 into vias_gen$1$6.ext:
+Processing vias_gen$1$6
+Extracting guard_ring_gen$27 into guard_ring_gen$27.ext:
+Processing guard_ring_gen$27
+Extracting ELAD1_VICTIM_GUARDED into ELAD1_VICTIM_GUARDED.ext:
+Processing ELAD1_VICTIM_GUARDED
+Extracting vias_gen$4$21 into vias_gen$4$21.ext:
+Processing vias_gen$4$21
+Extracting guard_ring_gen$22 into guard_ring_gen$22.ext:
+Processing guard_ring_gen$22
+Extracting vias_gen$3$12 into vias_gen$3$12.ext:
+Processing vias_gen$3$12
+Extracting nfet_1_2$1$1$1$1$4 into nfet_1_2$1$1$1$1$4.ext:
+Processing nfet_1_2$1$1$1$1$4
+Extracting nfet_1_2$2$1$1$4 into nfet_1_2$2$1$1$4.ext:
+Processing nfet_1_2$2$1$1$4
+Extracting nfet_1_2$1$1$2$4 into nfet_1_2$1$1$2$4.ext:
+Processing nfet_1_2$1$1$2$4
+Extracting nfet_1_2$2$2$4 into nfet_1_2$2$2$4.ext:
+Processing nfet_1_2$2$2$4
+Extracting nfet_1_2$1$2$4 into nfet_1_2$1$2$4.ext:
+Processing nfet_1_2$1$2$4
+Extracting nfet_1_2$3$4 into nfet_1_2$3$4.ext:
+Processing nfet_1_2$3$4
+Extracting nfet_1_2$1$1$1$5 into nfet_1_2$1$1$1$5.ext:
+Processing nfet_1_2$1$1$1$5
+Extracting nfet_1_2$2$1$5 into nfet_1_2$2$1$5.ext:
+Processing nfet_1_2$2$1$5
+Extracting nfet_1_2$1$1$6 into nfet_1_2$1$1$6.ext:
+Processing nfet_1_2$1$1$6
+Extracting nfet_1_2$2$6 into nfet_1_2$2$6.ext:
+Processing nfet_1_2$2$6
+Extracting nfet_1_2$1$6 into nfet_1_2$1$6.ext:
+Processing nfet_1_2$1$6
+Extracting nfet_1_2$4 into nfet_1_2$4.ext:
+Processing nfet_1_2$4
+Extracting vias_gen$140 into vias_gen$140.ext:
+Processing vias_gen$140
+Extracting vias_gen$5$11 into vias_gen$5$11.ext:
+Processing vias_gen$5$11
+Extracting ELAD1_MIRROR_GROUPED into ELAD1_MIRROR_GROUPED.ext:
+Processing ELAD1_MIRROR_GROUPED
+Extracting vias_gen$7$3 into vias_gen$7$3.ext:
+Processing vias_gen$7$3
+Extracting vias_gen$6$5 into vias_gen$6$5.ext:
+Processing vias_gen$6$5
+Extracting vias_gen$4$20 into vias_gen$4$20.ext:
+Processing vias_gen$4$20
+Extracting guard_ring_gen$21 into guard_ring_gen$21.ext:
+Processing guard_ring_gen$21
+Extracting vias_gen$3$11 into vias_gen$3$11.ext:
+Processing vias_gen$3$11
+Extracting nfet_1_2$1$1$1$1 into nfet_1_2$1$1$1$1.ext:
+Processing nfet_1_2$1$1$1$1
+Extracting nfet_1_2$2$1$1 into nfet_1_2$2$1$1.ext:
+Processing nfet_1_2$2$1$1
+Extracting nfet_1_2$1$1$2 into nfet_1_2$1$1$2.ext:
+Processing nfet_1_2$1$1$2
+Extracting nfet_1_2$2$2 into nfet_1_2$2$2.ext:
+Processing nfet_1_2$2$2
+Extracting nfet_1_2$1$2 into nfet_1_2$1$2.ext:
+Processing nfet_1_2$1$2
+Extracting nfet_1_2$3 into nfet_1_2$3.ext:
+Processing nfet_1_2$3
+Extracting nfet_1_2$1$1$1 into nfet_1_2$1$1$1.ext:
+Processing nfet_1_2$1$1$1
+Extracting nfet_1_2$2$1 into nfet_1_2$2$1.ext:
+Processing nfet_1_2$2$1
+Extracting nfet_1_2$1$1 into nfet_1_2$1$1.ext:
+Processing nfet_1_2$1$1
+Extracting nfet_1_2$2 into nfet_1_2$2.ext:
+Processing nfet_1_2$2
+Extracting nfet_1_2$1 into nfet_1_2$1.ext:
+Processing nfet_1_2$1
+Extracting nfet_1_2 into nfet_1_2.ext:
+Processing nfet_1_2
+Extracting vias_gen$139 into vias_gen$139.ext:
+Processing vias_gen$139
+Extracting vias_gen$5$10 into vias_gen$5$10.ext:
+Processing vias_gen$5$10
+Extracting ELAD1_MIRROR_CC into ELAD1_MIRROR_CC.ext:
+Processing ELAD1_MIRROR_CC
+Extracting guard_ring_gen into guard_ring_gen.ext:
+Processing guard_ring_gen
+Extracting vias_gen$95 into vias_gen$95.ext:
+Processing vias_gen$95
+Extracting ELAD1_ANALOG_CORE into ELAD1_ANALOG_CORE.ext:
+Processing ELAD1_ANALOG_CORE
+exttosim finished.
+Note:  This option has been deprecated and is unused.
+Extracting UA4
+Extracting UA1
+Extracting UA2
+Extracting VGND
+Extracting VDPWR
+Extracting UA0
+Extracting UA3
+Extracting CLR_PG
+Extracting CLR_PC
+Extracting CLR_MG
+Extracting CLR_MC
+Extracting CLR_N
+Extracting UA5
+Total Nets: 564
+Nets extracted: 13 (0.023050)
+Nets output: 13 (0.023050)
+exttospice finished.

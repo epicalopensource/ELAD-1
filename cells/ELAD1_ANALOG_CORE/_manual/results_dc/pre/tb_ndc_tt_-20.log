@@ -1,0 +1,720 @@
+Warning: m=xx on .subckt line will override multiplier m hierarchy!
+
+Error: -454897 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+Note: Compatibility modes selected: hs a
+
+
+Circuit: * noise dc tt_-20
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = -20.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  3.00000e-01Error: -454925 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.05000e-01Error: -454927 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.10000e-01Error: -454929 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.15000e-01Error: -454931 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+Error: -454933 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.25000e-01Error: -454934 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.30000e-01Error: -454936 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.35000e-01Error: -454938 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.40000e-01Error: -454940 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.45000e-01Error: -454942 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+Error: -454944 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.55000e-01Error: -454946 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.60000e-01Error: -454947 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.65000e-01Error: -454949 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.70000e-01Error: -454951 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.75000e-01Error: -454953 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.80000e-01Error: -454955 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.85000e-01Error: -454957 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.90000e-01Error: -454959 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  3.95000e-01Error: -454960 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.00000e-01Error: -454962 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.05000e-01Error: -454964 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.10000e-01Error: -454966 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.15000e-01Error: -454968 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.20000e-01Error: -454970 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.25000e-01Error: -454971 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.30000e-01Error: -454973 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.35000e-01Error: -454975 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.40000e-01Error: -454977 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.45000e-01Error: -454979 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.50000e-01Error: -454981 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.55000e-01Error: -454983 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.60000e-01Error: -454984 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.65000e-01Error: -454986 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.70000e-01Error: -454988 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.75000e-01Error: -454990 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.80000e-01Error: -454992 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.85000e-01Error: -454994 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.90000e-01Error: -454996 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  4.95000e-01Error: -454997 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.00000e-01Error: -454999 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.05000e-01Error: -455001 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.10000e-01Error: -455003 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.15000e-01Error: -455005 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.20000e-01Error: -455007 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.25000e-01Error: -455009 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.30000e-01Error: -455010 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.35000e-01Error: -455012 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.40000e-01Error: -455014 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.45000e-01Error: -455016 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.50000e-01Error: -455018 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.55000e-01Error: -455020 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.60000e-01Error: -455021 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.65000e-01Error: -455023 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.70000e-01Error: -455025 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.75000e-01Error: -455027 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.80000e-01Error: -455029 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.85000e-01Error: -455031 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.90000e-01Error: -455033 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  5.95000e-01Error: -455034 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.00000e-01Error: -455036 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.05000e-01Error: -455038 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.10000e-01Error: -455040 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.15000e-01Error: -455042 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.20000e-01Error: -455044 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.25000e-01Error: -455046 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.30000e-01Error: -455047 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.35000e-01Error: -455049 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.40000e-01Error: -455051 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+Error: -455053 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.50000e-01Error: -455055 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.55000e-01Error: -455057 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.60000e-01Error: -455058 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.65000e-01Error: -455060 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.70000e-01Error: -455062 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.75000e-01Error: -455064 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.80000e-01Error: -455066 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.85000e-01Error: -455068 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.90000e-01Error: -455070 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  6.95000e-01Error: -455071 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.00000e-01Error: -455073 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.05000e-01Error: -455075 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.10000e-01Error: -455077 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.15000e-01Error: -455079 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.20000e-01Error: -455081 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.25000e-01Error: -455083 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.30000e-01Error: -455084 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.35000e-01Error: -455086 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.40000e-01Error: -455088 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.45000e-01Error: -455090 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.50000e-01Error: -455092 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.55000e-01Error: -455094 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.60000e-01Error: -455095 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.65000e-01Error: -455097 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.70000e-01Error: -455099 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.75000e-01Error: -455101 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.80000e-01Error: -455103 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.85000e-01Error: -455105 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.90000e-01Error: -455107 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  7.95000e-01Error: -455108 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.00000e-01Error: -455110 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.05000e-01Error: -455112 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.10000e-01Error: -455114 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.15000e-01Error: -455116 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.20000e-01Error: -455118 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.25000e-01Error: -455120 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.30000e-01Error: -455121 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.35000e-01Error: -455123 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.40000e-01Error: -455125 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.45000e-01Error: -455127 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.50000e-01Error: -455129 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.55000e-01Error: -455131 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.60000e-01Error: -455132 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.65000e-01Error: -455134 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.70000e-01Error: -455136 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.75000e-01Error: -455138 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.80000e-01Error: -455140 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.85000e-01Error: -455142 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.90000e-01Error: -455144 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  8.95000e-01Error: -455145 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.00000e-01Error: -455147 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.05000e-01Error: -455149 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.10000e-01Error: -455151 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.15000e-01Error: -455153 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.20000e-01Error: -455155 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.25000e-01Error: -455156 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.30000e-01Error: -455158 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.35000e-01Error: -455160 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.40000e-01Error: -455162 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.45000e-01Error: -455164 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.50000e-01Error: -455166 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.55000e-01Error: -455168 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.60000e-01Error: -455169 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.65000e-01Error: -455171 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.70000e-01Error: -455173 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.75000e-01Error: -455175 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.80000e-01Error: -455177 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.85000e-01Error: -455179 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.90000e-01Error: -455180 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  9.95000e-01Error: -455182 out of range for sqrt
+    in line b.xdut.xagg.xrl.xsky130_fd_pr__res_xhigh_po_0p69.brbody_1
+
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+ Reference value :  1.00000e+00
+No. of Data Rows : 141
+ngspice-47 done
